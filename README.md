@@ -26,4 +26,5 @@ Recording is configured in `config/robot.yaml`, evaluation in `.env` (see `.env.
 `data/` and `outputs/` (datasets, trained policies) are not tracked by git.
 
 Documentation: [data collection](docs/data-collection.md), [training](docs/training.md),
-[evaluation](docs/evaluation.md).
+[evaluation](docs/evaluation.md), [results](docs/results.md): which policies work and which do not.
+The numbers behind it are in `results/`.

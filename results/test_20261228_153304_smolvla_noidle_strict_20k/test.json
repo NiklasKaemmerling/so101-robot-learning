@@ -1,0 +1,18 @@
+{
+  "stage": "final",
+  "policy": "outputs/train/smolvla_stack_cubes_noidle_strict/checkpoints/020000/pretrained_model",
+  "layout": 3,
+  "seconds": 120,
+  "time": "2026-12-28 15:35:42",
+  "counts": true,
+  "stopped": false,
+  "pose": [
+    -6.5,
+    -104.0,
+    97.8,
+    79.6,
+    9.6,
+    19.9
+  ],
+  "gripper": 16.2
+}

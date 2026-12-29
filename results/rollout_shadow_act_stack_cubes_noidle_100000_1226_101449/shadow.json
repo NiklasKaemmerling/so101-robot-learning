@@ -1,0 +1,547 @@
+{
+  "steps": 1794,
+  "commands kept from the arm": 1798,
+  "count": {
+    "jump": 39,
+    "outside range": 0,
+    "far from arm": 48,
+    "not a number": 0
+  },
+  "worst": {
+    "jump": 22.8,
+    "outside range": 0.0,
+    "far from arm": 38.8
+  },
+  "median distance to your driving": {
+    "shoulder_pan": 2.2,
+    "shoulder_lift": 5.5,
+    "elbow_flex": 3.4,
+    "wrist_flex": 2.7,
+    "wrist_roll": 1.9,
+    "gripper": 2.8
+  },
+  "events": [
+    {
+      "step": 56,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 87,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 5.6
+    },
+    {
+      "step": 92,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 6.8
+    },
+    {
+      "step": 187,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.5
+    },
+    {
+      "step": 188,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.2
+    },
+    {
+      "step": 189,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.2
+    },
+    {
+      "step": 190,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.9
+    },
+    {
+      "step": 191,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.4
+    },
+    {
+      "step": 192,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.2
+    },
+    {
+      "step": 193,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.0
+    },
+    {
+      "step": 194,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.1
+    },
+    {
+      "step": 195,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.5
+    },
+    {
+      "step": 196,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.4
+    },
+    {
+      "step": 197,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.8
+    },
+    {
+      "step": 198,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.7
+    },
+    {
+      "step": 199,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.8
+    },
+    {
+      "step": 200,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.2
+    },
+    {
+      "step": 201,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.7
+    },
+    {
+      "step": 202,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.1
+    },
+    {
+      "step": 203,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.5
+    },
+    {
+      "step": 204,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.6
+    },
+    {
+      "step": 205,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.0
+    },
+    {
+      "step": 206,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.4
+    },
+    {
+      "step": 209,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.0
+    },
+    {
+      "step": 210,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.6
+    },
+    {
+      "step": 211,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.9
+    },
+    {
+      "step": 315,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 22.8
+    },
+    {
+      "step": 431,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.8
+    },
+    {
+      "step": 432,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.1
+    },
+    {
+      "step": 433,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.6
+    },
+    {
+      "step": 434,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.3
+    },
+    {
+      "step": 447,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 452,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 512,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 711,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 723,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.2
+    },
+    {
+      "step": 812,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 5.6
+    },
+    {
+      "step": 855,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 6.7
+    },
+    {
+      "step": 860,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 7.0
+    },
+    {
+      "step": 867,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 17.9
+    },
+    {
+      "step": 872,
+      "what": "jump",
+      "joint": "wrist_flex",
+      "by": 7.0
+    },
+    {
+      "step": 891,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 896,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 1004,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 1007,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.5
+    },
+    {
+      "step": 1008,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.0
+    },
+    {
+      "step": 1009,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.3
+    },
+    {
+      "step": 1010,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.6
+    },
+    {
+      "step": 1011,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 1023,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 1028,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 1059,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 19.2
+    },
+    {
+      "step": 1095,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 11.7
+    },
+    {
+      "step": 1100,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 9.9
+    },
+    {
+      "step": 1232,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.1
+    },
+    {
+      "step": 1244,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 1263,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 9.9
+    },
+    {
+      "step": 1383,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 21.1
+    },
+    {
+      "step": 1419,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 20.2
+    },
+    {
+      "step": 1431,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 1436,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 1479,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 5.1
+    },
+    {
+      "step": 1484,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 1491,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 1587,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.5
+    },
+    {
+      "step": 1592,
+      "what": "jump",
+      "joint": "wrist_flex",
+      "by": 6.6
+    },
+    {
+      "step": 1599,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 1652,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 11.0
+    },
+    {
+      "step": 1726,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.7
+    },
+    {
+      "step": 1727,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.9
+    },
+    {
+      "step": 1728,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.9
+    },
+    {
+      "step": 1729,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.0
+    },
+    {
+      "step": 1730,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.2
+    },
+    {
+      "step": 1731,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.4
+    },
+    {
+      "step": 1732,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.2
+    },
+    {
+      "step": 1733,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.8
+    },
+    {
+      "step": 1734,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.7
+    },
+    {
+      "step": 1735,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.6
+    },
+    {
+      "step": 1736,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.5
+    },
+    {
+      "step": 1737,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.0
+    },
+    {
+      "step": 1738,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.6
+    },
+    {
+      "step": 1739,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.8
+    },
+    {
+      "step": 1740,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.6
+    },
+    {
+      "step": 1741,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.2
+    },
+    {
+      "step": 1742,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.2
+    },
+    {
+      "step": 1743,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.5
+    },
+    {
+      "step": 1748,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.6
+    }
+  ]
+}

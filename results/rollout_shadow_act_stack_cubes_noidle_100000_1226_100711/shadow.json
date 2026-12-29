@@ -1,0 +1,6433 @@
+{
+  "steps": 3583,
+  "commands kept from the arm": 3587,
+  "count": {
+    "jump": 302,
+    "outside range": 181,
+    "far from arm": 585,
+    "not a number": 0
+  },
+  "worst": {
+    "jump": 30.1,
+    "outside range": 16.1,
+    "far from arm": 67.7
+  },
+  "median distance to your driving": {
+    "shoulder_pan": 22.5,
+    "shoulder_lift": 12.5,
+    "elbow_flex": 17.5,
+    "wrist_flex": 1.7,
+    "wrist_roll": 3.7,
+    "gripper": 0.7
+  },
+  "events": [
+    {
+      "step": 20,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.7
+    },
+    {
+      "step": 27,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 32,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 32,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.4
+    },
+    {
+      "step": 33,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 34,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.1
+    },
+    {
+      "step": 35,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.2
+    },
+    {
+      "step": 36,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 6.6
+    },
+    {
+      "step": 37,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 5.7
+    },
+    {
+      "step": 39,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 40,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 41,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.5
+    },
+    {
+      "step": 42,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.0
+    },
+    {
+      "step": 43,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 6.7
+    },
+    {
+      "step": 44,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 15.4
+    },
+    {
+      "step": 45,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 15.0
+    },
+    {
+      "step": 46,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 47,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 48,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.6
+    },
+    {
+      "step": 49,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.8
+    },
+    {
+      "step": 50,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 51,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 52,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 53,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 54,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 55,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.5
+    },
+    {
+      "step": 56,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.7
+    },
+    {
+      "step": 57,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 58,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 59,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 60,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 61,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 62,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.1
+    },
+    {
+      "step": 63,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 64,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.1
+    },
+    {
+      "step": 65,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 66,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.9
+    },
+    {
+      "step": 67,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 68,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 16.1
+    },
+    {
+      "step": 69,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 15.6
+    },
+    {
+      "step": 70,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.7
+    },
+    {
+      "step": 71,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 72,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.8
+    },
+    {
+      "step": 73,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 74,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 75,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 76,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 77,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 78,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 79,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 80,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 81,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 82,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 83,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 84,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 85,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 86,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.0
+    },
+    {
+      "step": 87,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 88,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.1
+    },
+    {
+      "step": 89,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 90,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 91,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 92,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 93,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.3
+    },
+    {
+      "step": 94,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 95,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 96,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 97,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 98,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.6
+    },
+    {
+      "step": 99,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 100,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 101,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.1
+    },
+    {
+      "step": 102,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 103,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 104,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 15.2
+    },
+    {
+      "step": 105,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 106,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.3
+    },
+    {
+      "step": 107,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 108,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.4
+    },
+    {
+      "step": 109,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 110,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.5
+    },
+    {
+      "step": 111,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 112,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 113,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 114,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 115,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 116,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.9
+    },
+    {
+      "step": 117,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.5
+    },
+    {
+      "step": 118,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 119,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 120,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.8
+    },
+    {
+      "step": 121,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 122,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.6
+    },
+    {
+      "step": 123,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.1
+    },
+    {
+      "step": 124,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 125,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 126,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 127,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 128,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 129,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 130,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 131,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 132,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.6
+    },
+    {
+      "step": 133,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.1
+    },
+    {
+      "step": 134,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 7.4
+    },
+    {
+      "step": 135,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 136,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 137,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 138,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 139,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.1
+    },
+    {
+      "step": 140,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 141,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 142,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.2
+    },
+    {
+      "step": 143,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.2
+    },
+    {
+      "step": 144,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 145,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.8
+    },
+    {
+      "step": 146,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.4
+    },
+    {
+      "step": 147,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.1
+    },
+    {
+      "step": 148,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.8
+    },
+    {
+      "step": 149,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 150,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.8
+    },
+    {
+      "step": 151,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 152,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 153,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 154,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.1
+    },
+    {
+      "step": 155,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 13.0
+    },
+    {
+      "step": 156,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 157,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 158,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 159,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 160,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 161,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.5
+    },
+    {
+      "step": 162,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 163,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 164,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.8
+    },
+    {
+      "step": 165,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.5
+    },
+    {
+      "step": 166,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 167,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 168,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.9
+    },
+    {
+      "step": 169,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 170,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.8
+    },
+    {
+      "step": 171,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 172,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 173,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 174,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 175,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.2
+    },
+    {
+      "step": 176,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 177,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.9
+    },
+    {
+      "step": 178,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.4
+    },
+    {
+      "step": 179,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 180,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 181,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 182,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.1
+    },
+    {
+      "step": 183,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.4
+    },
+    {
+      "step": 184,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 185,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 186,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 187,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.3
+    },
+    {
+      "step": 188,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 189,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 190,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 191,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 192,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 193,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 194,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.9
+    },
+    {
+      "step": 195,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 196,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 197,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 198,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.1
+    },
+    {
+      "step": 199,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.6
+    },
+    {
+      "step": 200,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 201,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 202,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.9
+    },
+    {
+      "step": 203,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 204,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.5
+    },
+    {
+      "step": 205,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 8.1
+    },
+    {
+      "step": 206,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 7.6
+    },
+    {
+      "step": 207,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 7.8
+    },
+    {
+      "step": 208,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 7.5
+    },
+    {
+      "step": 208,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.1
+    },
+    {
+      "step": 209,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 7.1
+    },
+    {
+      "step": 209,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.7
+    },
+    {
+      "step": 210,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 6.6
+    },
+    {
+      "step": 210,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.2
+    },
+    {
+      "step": 211,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 5.9
+    },
+    {
+      "step": 211,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.1
+    },
+    {
+      "step": 212,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 6.0
+    },
+    {
+      "step": 212,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.5
+    },
+    {
+      "step": 213,
+      "what": "outside range",
+      "joint": "shoulder_lift",
+      "by": 5.4
+    },
+    {
+      "step": 213,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.1
+    },
+    {
+      "step": 214,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.1
+    },
+    {
+      "step": 215,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.6
+    },
+    {
+      "step": 216,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.4
+    },
+    {
+      "step": 217,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.0
+    },
+    {
+      "step": 218,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.5
+    },
+    {
+      "step": 219,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.4
+    },
+    {
+      "step": 220,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.9
+    },
+    {
+      "step": 221,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.5
+    },
+    {
+      "step": 222,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.5
+    },
+    {
+      "step": 223,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.4
+    },
+    {
+      "step": 224,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.0
+    },
+    {
+      "step": 225,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.3
+    },
+    {
+      "step": 226,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.9
+    },
+    {
+      "step": 227,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.7
+    },
+    {
+      "step": 228,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.7
+    },
+    {
+      "step": 229,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.5
+    },
+    {
+      "step": 230,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.3
+    },
+    {
+      "step": 231,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.0
+    },
+    {
+      "step": 232,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.3
+    },
+    {
+      "step": 233,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.4
+    },
+    {
+      "step": 234,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.3
+    },
+    {
+      "step": 235,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.7
+    },
+    {
+      "step": 236,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.1
+    },
+    {
+      "step": 237,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.9
+    },
+    {
+      "step": 238,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.2
+    },
+    {
+      "step": 239,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.0
+    },
+    {
+      "step": 267,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 272,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.6
+    },
+    {
+      "step": 279,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 24.9
+    },
+    {
+      "step": 284,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.7
+    },
+    {
+      "step": 291,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 351,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 17.0
+    },
+    {
+      "step": 471,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 21.7
+    },
+    {
+      "step": 483,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.6
+    },
+    {
+      "step": 488,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.0
+    },
+    {
+      "step": 613,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.8
+    },
+    {
+      "step": 614,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.9
+    },
+    {
+      "step": 699,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 18.0
+    },
+    {
+      "step": 711,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.1
+    },
+    {
+      "step": 716,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 16.7
+    },
+    {
+      "step": 915,
+      "what": "jump",
+      "joint": "wrist_flex",
+      "by": 10.8
+    },
+    {
+      "step": 920,
+      "what": "jump",
+      "joint": "wrist_flex",
+      "by": 11.7
+    },
+    {
+      "step": 927,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.2
+    },
+    {
+      "step": 932,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 20.7
+    },
+    {
+      "step": 956,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.9
+    },
+    {
+      "step": 1035,
+      "what": "jump",
+      "joint": "gripper",
+      "by": 19.6
+    },
+    {
+      "step": 1107,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.4
+    },
+    {
+      "step": 1112,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.8
+    },
+    {
+      "step": 1112,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.8
+    },
+    {
+      "step": 1113,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.4
+    },
+    {
+      "step": 1114,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.8
+    },
+    {
+      "step": 1115,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 44.3
+    },
+    {
+      "step": 1116,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 49.1
+    },
+    {
+      "step": 1117,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 51.6
+    },
+    {
+      "step": 1118,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 54.1
+    },
+    {
+      "step": 1119,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.4
+    },
+    {
+      "step": 1119,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.7
+    },
+    {
+      "step": 1120,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.9
+    },
+    {
+      "step": 1121,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 40.9
+    },
+    {
+      "step": 1122,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 43.1
+    },
+    {
+      "step": 1123,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 43.2
+    },
+    {
+      "step": 1124,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.8
+    },
+    {
+      "step": 1153,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.4
+    },
+    {
+      "step": 1154,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.6
+    },
+    {
+      "step": 1155,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.7
+    },
+    {
+      "step": 1158,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 1159,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1160,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.6
+    },
+    {
+      "step": 1160,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.0
+    },
+    {
+      "step": 1161,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.7
+    },
+    {
+      "step": 1162,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.0
+    },
+    {
+      "step": 1163,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 38.2
+    },
+    {
+      "step": 1164,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.2
+    },
+    {
+      "step": 1165,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 40.3
+    },
+    {
+      "step": 1166,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 40.5
+    },
+    {
+      "step": 1167,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.1
+    },
+    {
+      "step": 1169,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.3
+    },
+    {
+      "step": 1170,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.6
+    },
+    {
+      "step": 1171,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.9
+    },
+    {
+      "step": 1172,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.7
+    },
+    {
+      "step": 1173,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1174,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1175,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.2
+    },
+    {
+      "step": 1176,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.0
+    },
+    {
+      "step": 1177,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 41.9
+    },
+    {
+      "step": 1178,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 46.0
+    },
+    {
+      "step": 1179,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 26.7
+    },
+    {
+      "step": 1182,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1183,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 1184,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 26.6
+    },
+    {
+      "step": 1187,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.2
+    },
+    {
+      "step": 1188,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.1
+    },
+    {
+      "step": 1189,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.9
+    },
+    {
+      "step": 1190,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 42.2
+    },
+    {
+      "step": 1191,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.8
+    },
+    {
+      "step": 1193,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1194,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 1195,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.6
+    },
+    {
+      "step": 1196,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.1
+    },
+    {
+      "step": 1200,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1201,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.1
+    },
+    {
+      "step": 1202,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.1
+    },
+    {
+      "step": 1203,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.4
+    },
+    {
+      "step": 1206,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1207,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.6
+    },
+    {
+      "step": 1208,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.5
+    },
+    {
+      "step": 1213,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 1214,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.9
+    },
+    {
+      "step": 1215,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.7
+    },
+    {
+      "step": 1219,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1220,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 20.7
+    },
+    {
+      "step": 1231,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1232,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.0
+    },
+    {
+      "step": 1237,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1238,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.2
+    },
+    {
+      "step": 1243,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 1244,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 1249,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1250,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1251,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 1255,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1256,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.0
+    },
+    {
+      "step": 1262,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1263,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 1268,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 1274,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 1280,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 1286,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 1287,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 1292,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.9
+    },
+    {
+      "step": 1298,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1304,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 1309,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1310,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.7
+    },
+    {
+      "step": 1311,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 1316,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.7
+    },
+    {
+      "step": 1322,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1328,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 1333,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 1334,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1335,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 1340,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 1346,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1352,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 1358,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1364,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 1370,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 1371,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 1376,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.9
+    },
+    {
+      "step": 1381,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1382,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 1388,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 1393,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1394,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 1395,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 1399,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1400,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 1405,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 1406,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.6
+    },
+    {
+      "step": 1407,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 1411,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.0
+    },
+    {
+      "step": 1412,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.2
+    },
+    {
+      "step": 1418,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 1419,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 1424,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.1
+    },
+    {
+      "step": 1429,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 1430,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 1435,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1436,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 1441,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 1442,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1443,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 1448,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.4
+    },
+    {
+      "step": 1454,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1460,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 1465,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1466,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 1467,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 1472,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.4
+    },
+    {
+      "step": 1479,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 1484,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.6
+    },
+    {
+      "step": 1490,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1491,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 1496,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 1503,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 1508,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.5
+    },
+    {
+      "step": 1520,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.9
+    },
+    {
+      "step": 1526,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 1531,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1532,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 1537,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 1538,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.6
+    },
+    {
+      "step": 1542,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1543,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 1544,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.5
+    },
+    {
+      "step": 1549,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1550,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.0
+    },
+    {
+      "step": 1555,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 1556,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 1561,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1562,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1563,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 1568,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.0
+    },
+    {
+      "step": 1573,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1574,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1575,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 1580,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.2
+    },
+    {
+      "step": 1586,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1592,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.6
+    },
+    {
+      "step": 1597,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1598,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1599,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 1604,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.0
+    },
+    {
+      "step": 1610,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1616,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 1622,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1628,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.5
+    },
+    {
+      "step": 1633,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1634,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 1635,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 1640,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 1645,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1646,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 1647,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 1652,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.5
+    },
+    {
+      "step": 1658,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 1664,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 1669,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1670,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1671,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 1676,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 1681,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1682,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.7
+    },
+    {
+      "step": 1683,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 1687,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1688,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.0
+    },
+    {
+      "step": 1694,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1700,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.4
+    },
+    {
+      "step": 1706,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1707,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 1712,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.0
+    },
+    {
+      "step": 1717,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1718,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1723,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1724,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 1729,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1730,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.7
+    },
+    {
+      "step": 1736,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 1742,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 1743,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 1748,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.5
+    },
+    {
+      "step": 1753,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1754,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 1755,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 1759,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1760,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.1
+    },
+    {
+      "step": 1764,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 1765,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 1766,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.0
+    },
+    {
+      "step": 1767,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.9
+    },
+    {
+      "step": 1770,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1771,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1772,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.2
+    },
+    {
+      "step": 1777,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 1778,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.3
+    },
+    {
+      "step": 1779,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.0
+    },
+    {
+      "step": 1783,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1784,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.9
+    },
+    {
+      "step": 1789,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1790,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.5
+    },
+    {
+      "step": 1791,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 1794,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1795,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 1796,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.9
+    },
+    {
+      "step": 1801,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1802,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.7
+    },
+    {
+      "step": 1807,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1808,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 1813,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 1814,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1815,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 1819,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1820,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 1825,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1826,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 1827,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 1831,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 1832,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 1836,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1837,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 1838,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.2
+    },
+    {
+      "step": 1843,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1844,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 1849,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1850,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 1851,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 1855,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 1856,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.6
+    },
+    {
+      "step": 1861,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1862,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 1863,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 1866,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1867,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 1868,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.2
+    },
+    {
+      "step": 1873,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 1874,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 1878,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1879,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 1880,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.1
+    },
+    {
+      "step": 1884,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 1885,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1886,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.5
+    },
+    {
+      "step": 1887,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 1890,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1891,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 1892,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.0
+    },
+    {
+      "step": 1897,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1898,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 1902,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 1903,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.7
+    },
+    {
+      "step": 1904,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 1908,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 1909,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.7
+    },
+    {
+      "step": 1910,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.1
+    },
+    {
+      "step": 1911,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 1914,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.0
+    },
+    {
+      "step": 1915,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1916,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.6
+    },
+    {
+      "step": 1921,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 1922,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1927,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 1928,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.8
+    },
+    {
+      "step": 1933,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 1934,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.7
+    },
+    {
+      "step": 1935,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 1938,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 1939,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 1940,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 1944,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 1945,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 1946,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.8
+    },
+    {
+      "step": 1947,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 1951,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1952,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.2
+    },
+    {
+      "step": 1957,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 1958,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1963,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 1964,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 1969,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 1970,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 1971,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.2
+    },
+    {
+      "step": 1975,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 1976,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.7
+    },
+    {
+      "step": 1982,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 1988,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 1994,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 1995,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 2000,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 2005,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2006,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 2007,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 2011,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2012,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 2017,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 2018,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 2019,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 2024,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.1
+    },
+    {
+      "step": 2030,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2036,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 2041,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2042,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.0
+    },
+    {
+      "step": 2043,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 2046,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2047,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2048,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.3
+    },
+    {
+      "step": 2053,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2054,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.6
+    },
+    {
+      "step": 2060,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.8
+    },
+    {
+      "step": 2066,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2067,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 2072,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.9
+    },
+    {
+      "step": 2091,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 2096,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.9
+    },
+    {
+      "step": 2108,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 2115,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 2120,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.4
+    },
+    {
+      "step": 2127,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 2132,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 2151,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 2156,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.9
+    },
+    {
+      "step": 2163,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.2
+    },
+    {
+      "step": 2168,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.4
+    },
+    {
+      "step": 2174,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2175,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 2180,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.7
+    },
+    {
+      "step": 2192,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 2198,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 2204,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.2
+    },
+    {
+      "step": 2209,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 2210,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2215,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2216,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.1
+    },
+    {
+      "step": 2221,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 2222,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.4
+    },
+    {
+      "step": 2223,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.8
+    },
+    {
+      "step": 2227,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2228,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.3
+    },
+    {
+      "step": 2233,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2234,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 2235,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.8
+    },
+    {
+      "step": 2240,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.9
+    },
+    {
+      "step": 2245,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2246,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 2247,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.5
+    },
+    {
+      "step": 2251,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2252,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.3
+    },
+    {
+      "step": 2257,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2258,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 2259,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 2263,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2264,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.1
+    },
+    {
+      "step": 2268,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2269,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 2270,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.1
+    },
+    {
+      "step": 2274,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2275,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2276,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.7
+    },
+    {
+      "step": 2282,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2287,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2288,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.8
+    },
+    {
+      "step": 2293,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 2294,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 2300,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.1
+    },
+    {
+      "step": 2305,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 2306,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.9
+    },
+    {
+      "step": 2307,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 2311,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2312,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.4
+    },
+    {
+      "step": 2317,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 2318,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.2
+    },
+    {
+      "step": 2319,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.9
+    },
+    {
+      "step": 2323,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 30.5
+    },
+    {
+      "step": 2324,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.5
+    },
+    {
+      "step": 2329,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 31.2
+    },
+    {
+      "step": 2330,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 32.6
+    },
+    {
+      "step": 2331,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 2335,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 30.2
+    },
+    {
+      "step": 2336,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.9
+    },
+    {
+      "step": 2342,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 2343,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 2347,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2348,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 2351,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2352,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 2353,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.0
+    },
+    {
+      "step": 2354,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.0
+    },
+    {
+      "step": 2355,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.3
+    },
+    {
+      "step": 2358,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2359,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 2360,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.3
+    },
+    {
+      "step": 2365,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 2366,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.5
+    },
+    {
+      "step": 2367,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 2370,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2371,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2372,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.4
+    },
+    {
+      "step": 2376,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.1
+    },
+    {
+      "step": 2377,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.3
+    },
+    {
+      "step": 2378,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.7
+    },
+    {
+      "step": 2379,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 2384,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 2389,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2390,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.6
+    },
+    {
+      "step": 2391,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.5
+    },
+    {
+      "step": 2396,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.7
+    },
+    {
+      "step": 2400,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2401,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 2402,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 2403,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.9
+    },
+    {
+      "step": 2473,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.8
+    },
+    {
+      "step": 2474,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.9
+    },
+    {
+      "step": 2475,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.3
+    },
+    {
+      "step": 2479,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.4
+    },
+    {
+      "step": 2480,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.4
+    },
+    {
+      "step": 2480,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.3
+    },
+    {
+      "step": 2481,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.2
+    },
+    {
+      "step": 2482,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.7
+    },
+    {
+      "step": 2483,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 38.2
+    },
+    {
+      "step": 2484,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.4
+    },
+    {
+      "step": 2485,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 43.6
+    },
+    {
+      "step": 2486,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 47.1
+    },
+    {
+      "step": 2487,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 27.1
+    },
+    {
+      "step": 2490,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.5
+    },
+    {
+      "step": 2491,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.2
+    },
+    {
+      "step": 2492,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 2492,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 28.6
+    },
+    {
+      "step": 2493,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.9
+    },
+    {
+      "step": 2494,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.6
+    },
+    {
+      "step": 2495,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.5
+    },
+    {
+      "step": 2496,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.5
+    },
+    {
+      "step": 2497,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 40.4
+    },
+    {
+      "step": 2498,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 41.5
+    },
+    {
+      "step": 2499,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 23.3
+    },
+    {
+      "step": 2502,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2503,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.7
+    },
+    {
+      "step": 2504,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 25.4
+    },
+    {
+      "step": 2508,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 2509,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.9
+    },
+    {
+      "step": 2510,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.9
+    },
+    {
+      "step": 2511,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.3
+    },
+    {
+      "step": 2514,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.8
+    },
+    {
+      "step": 2515,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.8
+    },
+    {
+      "step": 2516,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.8
+    },
+    {
+      "step": 2520,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.5
+    },
+    {
+      "step": 2521,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.1
+    },
+    {
+      "step": 2522,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 39.5
+    },
+    {
+      "step": 2523,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.0
+    },
+    {
+      "step": 2526,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.0
+    },
+    {
+      "step": 2527,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.9
+    },
+    {
+      "step": 2528,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.8
+    },
+    {
+      "step": 2532,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 2533,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.3
+    },
+    {
+      "step": 2534,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.9
+    },
+    {
+      "step": 2535,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 2537,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2538,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 2539,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.0
+    },
+    {
+      "step": 2540,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.6
+    },
+    {
+      "step": 2545,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.8
+    },
+    {
+      "step": 2546,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 37.8
+    },
+    {
+      "step": 2547,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.1
+    },
+    {
+      "step": 2550,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.5
+    },
+    {
+      "step": 2551,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.8
+    },
+    {
+      "step": 2552,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.0
+    },
+    {
+      "step": 2557,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 2558,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.9
+    },
+    {
+      "step": 2559,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.0
+    },
+    {
+      "step": 2562,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.6
+    },
+    {
+      "step": 2563,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.9
+    },
+    {
+      "step": 2564,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.6
+    },
+    {
+      "step": 2569,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.9
+    },
+    {
+      "step": 2570,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.1
+    },
+    {
+      "step": 2571,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.4
+    },
+    {
+      "step": 2574,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.1
+    },
+    {
+      "step": 2575,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.7
+    },
+    {
+      "step": 2576,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.8
+    },
+    {
+      "step": 2580,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2581,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.6
+    },
+    {
+      "step": 2582,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.9
+    },
+    {
+      "step": 2583,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 2588,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.8
+    },
+    {
+      "step": 2593,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2594,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 2595,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 2600,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.6
+    },
+    {
+      "step": 2606,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2607,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 2612,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.2
+    },
+    {
+      "step": 2616,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 2617,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.8
+    },
+    {
+      "step": 2618,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.2
+    },
+    {
+      "step": 2619,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 2623,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 2624,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 16.2
+    },
+    {
+      "step": 2629,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 2630,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.5
+    },
+    {
+      "step": 2631,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 2635,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2636,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.7
+    },
+    {
+      "step": 2641,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 2642,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.3
+    },
+    {
+      "step": 2643,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.6
+    },
+    {
+      "step": 2647,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2648,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.2
+    },
+    {
+      "step": 2654,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 2655,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.7
+    },
+    {
+      "step": 2660,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.0
+    },
+    {
+      "step": 2665,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2666,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 2667,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 2671,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2672,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.7
+    },
+    {
+      "step": 2678,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2683,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2684,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 2689,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 2690,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.1
+    },
+    {
+      "step": 2691,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.4
+    },
+    {
+      "step": 2695,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 2696,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.4
+    },
+    {
+      "step": 2701,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2702,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 2703,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.4
+    },
+    {
+      "step": 2707,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2708,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.3
+    },
+    {
+      "step": 2714,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2715,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 2720,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 17.2
+    },
+    {
+      "step": 2726,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.0
+    },
+    {
+      "step": 2732,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.3
+    },
+    {
+      "step": 2738,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 2739,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 2744,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.3
+    },
+    {
+      "step": 2749,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2750,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 2751,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.3
+    },
+    {
+      "step": 2755,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2756,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.7
+    },
+    {
+      "step": 2760,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2761,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.4
+    },
+    {
+      "step": 2762,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.3
+    },
+    {
+      "step": 2763,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 2766,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2767,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2768,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.4
+    },
+    {
+      "step": 2773,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2774,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2775,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.5
+    },
+    {
+      "step": 2780,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.6
+    },
+    {
+      "step": 2786,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 2787,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 2792,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.3
+    },
+    {
+      "step": 2798,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 2799,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 2804,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.5
+    },
+    {
+      "step": 2810,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 2811,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.6
+    },
+    {
+      "step": 2816,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 19.9
+    },
+    {
+      "step": 2854,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2855,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2856,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.6
+    },
+    {
+      "step": 2857,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 36.1
+    },
+    {
+      "step": 2858,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.0
+    },
+    {
+      "step": 2859,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.1
+    },
+    {
+      "step": 2860,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.9
+    },
+    {
+      "step": 2861,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.9
+    },
+    {
+      "step": 2862,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 36.1
+    },
+    {
+      "step": 2863,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 38.1
+    },
+    {
+      "step": 2864,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.5
+    },
+    {
+      "step": 2865,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2866,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 2867,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.0
+    },
+    {
+      "step": 2868,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.8
+    },
+    {
+      "step": 2869,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.5
+    },
+    {
+      "step": 2870,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 42.6
+    },
+    {
+      "step": 2871,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 2871,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 10.6
+    },
+    {
+      "step": 2872,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.8
+    },
+    {
+      "step": 2873,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 36.8
+    },
+    {
+      "step": 2874,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 38.0
+    },
+    {
+      "step": 2875,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.8
+    },
+    {
+      "step": 2876,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.4
+    },
+    {
+      "step": 2877,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2878,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 2879,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.7
+    },
+    {
+      "step": 2880,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.2
+    },
+    {
+      "step": 2881,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 38.7
+    },
+    {
+      "step": 2882,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 41.5
+    },
+    {
+      "step": 2883,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 2883,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 10.9
+    },
+    {
+      "step": 2884,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.2
+    },
+    {
+      "step": 2885,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.0
+    },
+    {
+      "step": 2886,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 36.2
+    },
+    {
+      "step": 2887,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.9
+    },
+    {
+      "step": 2888,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 15.3
+    },
+    {
+      "step": 2890,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2891,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2892,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.1
+    },
+    {
+      "step": 2893,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 36.6
+    },
+    {
+      "step": 2894,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 39.5
+    },
+    {
+      "step": 2895,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 13.4
+    },
+    {
+      "step": 2898,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2899,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 2900,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 16.8
+    },
+    {
+      "step": 2917,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 2918,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 2923,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 2924,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 2929,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2930,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 2935,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2936,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.6
+    },
+    {
+      "step": 2941,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 2942,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.7
+    },
+    {
+      "step": 2946,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2947,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 2948,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.3
+    },
+    {
+      "step": 2952,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 2953,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2954,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.8
+    },
+    {
+      "step": 2958,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2959,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.8
+    },
+    {
+      "step": 2960,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 2965,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 2966,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 2971,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 2972,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.9
+    },
+    {
+      "step": 2978,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 2983,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.6
+    },
+    {
+      "step": 2984,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 2990,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.7
+    },
+    {
+      "step": 2995,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 2996,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.9
+    },
+    {
+      "step": 3001,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 3002,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.0
+    },
+    {
+      "step": 3007,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 3008,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.7
+    },
+    {
+      "step": 3014,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.3
+    },
+    {
+      "step": 3019,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 3020,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 3024,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 3025,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.0
+    },
+    {
+      "step": 3026,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.0
+    },
+    {
+      "step": 3029,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 3030,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 3031,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 3032,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 3037,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 3038,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.1
+    },
+    {
+      "step": 3042,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 3043,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 3044,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.1
+    },
+    {
+      "step": 3049,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 3050,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.4
+    },
+    {
+      "step": 3055,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.5
+    },
+    {
+      "step": 3056,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.4
+    },
+    {
+      "step": 3062,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.7
+    },
+    {
+      "step": 3066,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 3067,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 3068,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 3072,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.6
+    },
+    {
+      "step": 3073,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.4
+    },
+    {
+      "step": 3074,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.1
+    },
+    {
+      "step": 3077,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 3078,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 3079,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.5
+    },
+    {
+      "step": 3080,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.8
+    },
+    {
+      "step": 3085,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.3
+    },
+    {
+      "step": 3086,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.2
+    },
+    {
+      "step": 3091,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 3092,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.4
+    },
+    {
+      "step": 3097,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.7
+    },
+    {
+      "step": 3098,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.6
+    },
+    {
+      "step": 3103,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.9
+    },
+    {
+      "step": 3104,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.6
+    },
+    {
+      "step": 3110,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.0
+    },
+    {
+      "step": 3115,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.8
+    },
+    {
+      "step": 3116,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 11.0
+    },
+    {
+      "step": 3121,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 3122,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.3
+    },
+    {
+      "step": 3126,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.4
+    },
+    {
+      "step": 3127,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.9
+    },
+    {
+      "step": 3128,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 9.6
+    },
+    {
+      "step": 3133,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 3134,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.1
+    },
+    {
+      "step": 3139,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.4
+    },
+    {
+      "step": 3140,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.7
+    },
+    {
+      "step": 3146,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.4
+    },
+    {
+      "step": 3151,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 31.2
+    },
+    {
+      "step": 3152,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.6
+    },
+    {
+      "step": 3156,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.5
+    },
+    {
+      "step": 3157,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.1
+    },
+    {
+      "step": 3158,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 35.4
+    },
+    {
+      "step": 3159,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 10.3
+    },
+    {
+      "step": 3161,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 30.2
+    },
+    {
+      "step": 3162,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 32.1
+    },
+    {
+      "step": 3163,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.4
+    },
+    {
+      "step": 3164,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.3
+    },
+    {
+      "step": 3164,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 10.0
+    },
+    {
+      "step": 3165,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.2
+    },
+    {
+      "step": 3166,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.7
+    },
+    {
+      "step": 3167,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.6
+    },
+    {
+      "step": 3168,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 33.3
+    },
+    {
+      "step": 3169,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.1
+    },
+    {
+      "step": 3170,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 34.2
+    },
+    {
+      "step": 3171,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 10.2
+    },
+    {
+      "step": 3195,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 5.2
+    },
+    {
+      "step": 3200,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 5.6
+    },
+    {
+      "step": 3207,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 8.5
+    },
+    {
+      "step": 3212,
+      "what": "jump",
+      "joint": "wrist_roll",
+      "by": 8.2
+    },
+    {
+      "step": 3248,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 14.1
+    },
+    {
+      "step": 3327,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.5
+    },
+    {
+      "step": 3332,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 14.5
+    },
+    {
+      "step": 3432,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 30.3
+    },
+    {
+      "step": 3433,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 32.8
+    },
+    {
+      "step": 3434,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 33.9
+    },
+    {
+      "step": 3435,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 9.5
+    },
+    {
+      "step": 3439,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.4
+    },
+    {
+      "step": 3443,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.7
+    },
+    {
+      "step": 3444,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 32.2
+    },
+    {
+      "step": 3445,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.7
+    },
+    {
+      "step": 3446,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.7
+    },
+    {
+      "step": 3449,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.2
+    },
+    {
+      "step": 3450,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.5
+    },
+    {
+      "step": 3451,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.5
+    },
+    {
+      "step": 3464,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 31.8
+    },
+    {
+      "step": 3465,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.3
+    },
+    {
+      "step": 3466,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 33.8
+    },
+    {
+      "step": 3467,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.2
+    },
+    {
+      "step": 3468,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.2
+    },
+    {
+      "step": 3469,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 35.0
+    },
+    {
+      "step": 3470,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 34.1
+    },
+    {
+      "step": 3483,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 13.9
+    },
+    {
+      "step": 3488,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 9.6
+    },
+    {
+      "step": 3495,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 9.0
+    },
+    {
+      "step": 3500,
+      "what": "jump",
+      "joint": "shoulder_pan",
+      "by": 11.4
+    },
+    {
+      "step": 3519,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.9
+    },
+    {
+      "step": 3521,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 30.6
+    },
+    {
+      "step": 3522,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 36.4
+    },
+    {
+      "step": 3523,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 42.5
+    },
+    {
+      "step": 3524,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 37.8
+    },
+    {
+      "step": 3524,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 12.2
+    },
+    {
+      "step": 3525,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 40.5
+    },
+    {
+      "step": 3526,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 44.3
+    },
+    {
+      "step": 3527,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 48.6
+    },
+    {
+      "step": 3528,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 55.1
+    },
+    {
+      "step": 3529,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 60.4
+    },
+    {
+      "step": 3530,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 65.3
+    },
+    {
+      "step": 3531,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 40.8
+    },
+    {
+      "step": 3531,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 27.0
+    },
+    {
+      "step": 3532,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 45.1
+    },
+    {
+      "step": 3533,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 48.8
+    },
+    {
+      "step": 3534,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 53.2
+    },
+    {
+      "step": 3535,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 58.5
+    },
+    {
+      "step": 3536,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 43.7
+    },
+    {
+      "step": 3536,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 27.7
+    },
+    {
+      "step": 3537,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 44.9
+    },
+    {
+      "step": 3538,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 47.0
+    },
+    {
+      "step": 3539,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 48.6
+    },
+    {
+      "step": 3540,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 53.4
+    },
+    {
+      "step": 3541,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 58.7
+    },
+    {
+      "step": 3542,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 63.2
+    },
+    {
+      "step": 3543,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 41.5
+    },
+    {
+      "step": 3543,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 23.4
+    },
+    {
+      "step": 3544,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 45.2
+    },
+    {
+      "step": 3545,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 48.8
+    },
+    {
+      "step": 3546,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 52.7
+    },
+    {
+      "step": 3547,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 56.8
+    },
+    {
+      "step": 3548,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 46.0
+    },
+    {
+      "step": 3548,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 26.5
+    },
+    {
+      "step": 3549,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 48.6
+    },
+    {
+      "step": 3550,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 52.4
+    },
+    {
+      "step": 3551,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 55.4
+    },
+    {
+      "step": 3552,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 58.3
+    },
+    {
+      "step": 3553,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 61.6
+    },
+    {
+      "step": 3554,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 67.7
+    },
+    {
+      "step": 3555,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 46.2
+    },
+    {
+      "step": 3555,
+      "what": "jump",
+      "joint": "elbow_flex",
+      "by": 24.4
+    },
+    {
+      "step": 3556,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 50.2
+    },
+    {
+      "step": 3557,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 53.5
+    },
+    {
+      "step": 3558,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 57.6
+    },
+    {
+      "step": 3559,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 61.1
+    },
+    {
+      "step": 3560,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 40.6
+    },
+    {
+      "step": 3560,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 30.1
+    },
+    {
+      "step": 3561,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 43.1
+    },
+    {
+      "step": 3562,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 46.2
+    },
+    {
+      "step": 3563,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 48.5
+    },
+    {
+      "step": 3564,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 50.9
+    },
+    {
+      "step": 3565,
+      "what": "far from arm",
+      "joint": "shoulder_pan",
+      "by": 50.7
+    },
+    {
+      "step": 3566,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 55.9
+    },
+    {
+      "step": 3567,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 39.7
+    },
+    {
+      "step": 3567,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 18.4
+    },
+    {
+      "step": 3568,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 41.5
+    },
+    {
+      "step": 3569,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 43.6
+    },
+    {
+      "step": 3570,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 46.1
+    },
+    {
+      "step": 3571,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 48.6
+    },
+    {
+      "step": 3572,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 26.4
+    },
+    {
+      "step": 3574,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 31.3
+    },
+    {
+      "step": 3575,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 34.1
+    },
+    {
+      "step": 3576,
+      "what": "far from arm",
+      "joint": "elbow_flex",
+      "by": 39.1
+    },
+    {
+      "step": 3577,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 40.5
+    },
+    {
+      "step": 3578,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 47.4
+    },
+    {
+      "step": 3579,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 38.7
+    },
+    {
+      "step": 3579,
+      "what": "jump",
+      "joint": "shoulder_lift",
+      "by": 10.1
+    },
+    {
+      "step": 3580,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 43.1
+    },
+    {
+      "step": 3581,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 45.6
+    },
+    {
+      "step": 3582,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 48.4
+    },
+    {
+      "step": 3583,
+      "what": "far from arm",
+      "joint": "shoulder_lift",
+      "by": 51.5
+    }
+  ]
+}

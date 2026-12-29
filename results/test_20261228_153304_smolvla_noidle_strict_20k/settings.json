@@ -1,0 +1,1 @@
+{"policy": "outputs/train/smolvla_stack_cubes_noidle_strict/checkpoints/020000/pretrained_model", "seconds": 120, "replan": null, "p_gain": 32, "d_gain": 16, "max_step": 30}

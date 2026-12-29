@@ -14,6 +14,7 @@ nav = [
   { "Data collection" = "data-collection.md" },
   { "Training" = "training.md" },
   { "Evaluation" = "evaluation.md" },
+  { "Results" = "results.md" },
 ]
 
 [project.theme]

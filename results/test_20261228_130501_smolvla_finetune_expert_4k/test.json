@@ -1,0 +1,18 @@
+{
+  "stage": "reference",
+  "policy": "outputs/train/smolvla_finetune_stack_cubes_expert/checkpoints/004000/pretrained_model",
+  "layout": 1,
+  "seconds": 120,
+  "time": "2026-12-28 13:07:39",
+  "counts": true,
+  "stopped": false,
+  "pose": [
+    -7.7,
+    -104.5,
+    97.7,
+    76.6,
+    14.4,
+    12.9
+  ],
+  "gripper": 13.9
+}

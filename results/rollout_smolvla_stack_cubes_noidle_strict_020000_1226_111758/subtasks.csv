@@ -1,0 +1,16 @@
+subtask,start,end,seconds,outcome,grasps,helped
+place red,0.0,7.0,7.0,success,1,False
+place yellow,7.0,14.3,7.3,success,1,False
+place green,14.3,22.3,8.0,success,1,False
+knock over,22.3,24.2,1.9,success,,False
+place red,24.2,35.6,11.4,success,2,False
+place yellow,35.6,42.9,7.3,success,1,False
+place green,42.9,55.3,12.4,success,2,False
+knock over,55.3,57.2,1.9,success,,False
+place red,57.2,63.9,6.7,success,1,False
+place yellow,63.9,70.7,6.8,success,1,False
+place green,70.7,91.7,21.0,success,5,False
+knock over,91.7,93.5,1.8,success,,False
+place red,93.5,100.4,6.9,success,1,False
+place yellow,100.4,106.9,6.5,success,1,False
+place green,106.9,107.9,1.0,unfinished,0,False

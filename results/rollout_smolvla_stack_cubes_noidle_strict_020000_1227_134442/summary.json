@@ -1,0 +1,39 @@
+{
+  "minutes": 2.2,
+  "towers": 0,
+  "hands": 3,
+  "full loops": 1,
+  "median seconds per loop": null,
+  "place red": {
+    "success": 0,
+    "total": 0,
+    "collapse": 0,
+    "timeout": 0,
+    "median seconds": null,
+    "first grasp": 0
+  },
+  "place yellow": {
+    "success": 1,
+    "total": 1,
+    "collapse": 0,
+    "timeout": 0,
+    "median seconds": 58.5,
+    "first grasp": 0
+  },
+  "place green": {
+    "success": 1,
+    "total": 1,
+    "collapse": 0,
+    "timeout": 0,
+    "median seconds": 10.6,
+    "first grasp": 1
+  },
+  "knock over": {
+    "success": 1,
+    "total": 1,
+    "collapse": 0,
+    "timeout": 0,
+    "median seconds": 2.1,
+    "first grasp": null
+  }
+}

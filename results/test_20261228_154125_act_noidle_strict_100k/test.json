@@ -1,0 +1,18 @@
+{
+  "stage": "final",
+  "policy": "outputs/train/act_stack_cubes_noidle_strict/checkpoints/100000/pretrained_model",
+  "layout": 1,
+  "seconds": 120,
+  "time": "2026-12-28 15:43:59",
+  "counts": true,
+  "stopped": false,
+  "pose": [
+    -5.7,
+    -104.9,
+    97.8,
+    79.3,
+    7.4,
+    19.7
+  ],
+  "gripper": 14.3
+}

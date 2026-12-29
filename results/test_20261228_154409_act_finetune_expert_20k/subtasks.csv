@@ -1,0 +1,3 @@
+subtask,start,end,seconds,outcome,grasps,helped
+place red,0.0,60.1,60.1,timeout,17,False
+place red,60.1,118.3,58.2,unfinished,12,False

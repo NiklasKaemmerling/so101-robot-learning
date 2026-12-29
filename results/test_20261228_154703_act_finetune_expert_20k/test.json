@@ -1,0 +1,18 @@
+{
+  "stage": "final",
+  "policy": "outputs/train/act_finetune_stack_cubes_expert/checkpoints/020000/pretrained_model",
+  "layout": 2,
+  "seconds": 120,
+  "time": "2026-12-28 15:49:30",
+  "counts": true,
+  "stopped": false,
+  "pose": [
+    -5.7,
+    -103.5,
+    97.9,
+    79.5,
+    6.8,
+    20.2
+  ],
+  "gripper": 15.0
+}

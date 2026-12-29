@@ -1,0 +1,8 @@
+subtask,start,end,seconds,outcome,grasps,helped
+place red,0.0,10.7,10.7,success,2,False
+place yellow,10.7,22.4,11.7,hand,2,False
+place yellow,24.5,32.9,8.4,hand,4,True
+place yellow,34.7,50.0,15.3,hand,4,True
+place yellow,52.4,75.9,23.5,success,5,True
+place green,75.9,89.6,13.7,hand,2,True
+place green,91.3,106.9,15.6,hand,6,True
