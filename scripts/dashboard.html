@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SO-101 recording</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#101215;--panel:#181b20;--line:#2a2f37;--text:#e6e8eb;--dim:#8b939e;
+--ok:#3fb950;--warn:#d29922;--bad:#f85149;--na:#6e7681;--lead:#58a6ff;--fol:#3fb950;--sent:#d2a8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
+font:13px/1.4 system-ui,-apple-system,sans-serif}
+header{display:flex;gap:16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.badge{padding:4px 10px;border-radius:4px;font-weight:600;letter-spacing:.04em}
+.recording{background:var(--bad);color:#fff}.reset{background:var(--warn);color:#000}
+.saving,.starting{background:var(--na);color:#fff}.ready{background:#1f6feb;color:#fff}.done{background:var(--ok);color:#000}
+.task{font-weight:600}.dim{color:var(--dim)}
+.bar{flex:1;min-width:160px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar>div{height:100%;background:var(--text)}
+main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px;padding:12px}
+@media(max-width:1100px){main{grid-template-columns:1fr}}
+section{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px}
+h2{font-size:12px;font-weight:600;color:var(--dim);margin:0 0 8px;text-transform:uppercase;letter-spacing:.06em}
+.cams{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cams figure{margin:0}
+.cams img{width:100%;aspect-ratio:4/3;background:#000;display:block;border-radius:4px}
+.cams figcaption{display:flex;gap:10px;flex-wrap:wrap;padding-top:4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:4px;padding:6px 8px}
+.tile b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.na{color:var(--na)}
+.joints{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.joint canvas{width:100%;height:90px;display:block}
+.joint .hd{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+canvas.wide{width:100%;height:80px;display:block}
+.legend span{margin-right:12px}.legend i{display:inline-block;width:10px;height:3px;margin-right:4px;vertical-align:middle}
+ul{list-style:none;margin:0;padding:0;max-height:220px;overflow:auto}
+li{padding:2px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:3px 6px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+th{color:var(--dim);font-weight:500}
+.stale{position:fixed;inset:auto 16px 16px auto;background:var(--bad);color:#fff;padding:8px 12px;border-radius:4px;display:none}
+</style></head><body>
+<header>
+  <span id="phase" class="badge starting">STARTING</span>
+  <span id="episode" class="dim"></span>
+  <span class="task" id="task"></span>
+  <div class="bar"><div id="progress" style="width:0"></div></div>
+  <span id="time" class="dim"></span>
+</header>
+<main>
+  <div style="display:grid;gap:12px">
+    <section><h2>Scene</h2><div id="scene"></div></section>
+    <section><h2>Cameras</h2><div class="cams" id="cams"></div></section>
+    <section><h2>Joints, last 10 s</h2>
+      <div class="legend dim"><span><i style="background:var(--lead)"></i>leader</span>
+      <span><i style="background:var(--fol)"></i>follower</span><span><i style="background:var(--sent)"></i>sent goal</span>
+      <span><i style="background:#ffffff33"></i>load %</span></div>
+      <div class="joints" id="joints"></div></section>
+  </div>
+  <div style="display:grid;gap:12px;align-content:start">
+    <section><h2>Health</h2><div class="tiles" id="tiles"></div></section>
+    <section><h2>Issues now</h2><ul id="issues"></ul></section>
+    <section><h2>Tick period (ms)</h2><canvas class="wide" id="period"></canvas></section>
+    <section><h2>Saved episodes</h2><table id="eps"></table></section>
+    <section><h2>Event log</h2><ul id="events"></ul></section>
+  </div>
+</main>
+<div class="stale" id="stale">no data from recorder</div>
+<script>
+const $ = id => document.getElementById(id);
+let built = false, boot = null;
+// MJPEG <img> streams do not reconnect by themselves: retry on error and after a recorder restart
+function connectStream(img){ img.src = `/stream/${img.dataset.cam}?t=${Date.now()}`; }
+function watchStream(img){ img.onerror = () => setTimeout(() => connectStream(img), 1000); connectStream(img); }
+function fmt(v, d=1){ return v===null||v===undefined||Number.isNaN(v) ? "–" : Number(v).toFixed(d); }
+function tile(label, value, lvl, unit=""){ return `<div class="tile"><span class="dim">${label}</span><b class="${lvl||'na'}">${value}${unit}</b></div>`; }
+function build(s){
+  $("cams").innerHTML = Object.keys(s.cameras).map(n =>
+    `<figure><img data-cam="${n}" alt="${n}"><figcaption><b>${n}</b><span id="cam-${n}" class="dim"></span></figcaption></figure>`).join("");
+  $("joints").innerHTML = s.motors.map((m,i) =>
+    `<div class="joint"><div class="hd"><span>${m}</span><span id="jv-${i}" class="dim"></span></div><canvas id="jc-${i}"></canvas></div>`).join("");
+  document.querySelectorAll("img[data-cam]").forEach(watchStream);
+  built = true;
+}
+function plot(cv, t, series, colors, opts={}){
+  const dpr = window.devicePixelRatio||1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== w*dpr){ cv.width = w*dpr; cv.height = h*dpr; }
+  const g = cv.getContext("2d"); g.setTransform(dpr,0,0,dpr,0,0); g.clearRect(0,0,w,h);
+  let lo = Infinity, hi = -Infinity;
+  series.forEach(a => a.forEach(v => { if (v!==null){ lo = Math.min(lo,v); hi = Math.max(hi,v); }}));
+  if (opts.min!==undefined) lo = Math.min(lo, opts.min); if (opts.max!==undefined) hi = Math.max(hi, opts.max);
+  if (!isFinite(lo)) return; if (hi-lo < 1){ hi += .5; lo -= .5; }
+  const pad = (hi-lo)*.08; lo -= pad; hi += pad;
+  const x = i => t.length>1 ? (t[i]-t[0])/(t[t.length-1]-t[0])*w : 0, y = v => h - (v-lo)/(hi-lo)*h;
+  if (opts.load){ g.fillStyle = "#ffffff14"; opts.load.forEach((v,i)=>{ if(v!==null){ const bh = Math.min(Math.abs(v),100)/100*h; g.fillRect(x(i)-1, h-bh, 3, bh);} }); }
+  if (opts.ref!==undefined){ g.strokeStyle="#ffffff30"; g.setLineDash([3,3]); g.beginPath(); g.moveTo(0,y(opts.ref)); g.lineTo(w,y(opts.ref)); g.stroke(); g.setLineDash([]); }
+  series.forEach((a,k) => { g.strokeStyle = colors[k]; g.lineWidth = 1.4; g.beginPath();
+    let started=false; a.forEach((v,i) => { if (v===null) return; started ? g.lineTo(x(i),y(v)) : g.moveTo(x(i),y(v)); started=true; }); g.stroke(); });
+  g.fillStyle = "#8b939e"; g.font = "10px system-ui"; g.fillText(fmt(hi-pad,0), 2, 10); g.fillText(fmt(lo+pad,0), 2, h-2);
+}
+function update(s){
+  if (boot !== null && s.info.boot !== boot) built = false;  // recorder restarted
+  boot = s.info.boot;
+  if (!built) build(s);
+  const ph = s.phase, name = ph.name;
+  $("phase").className = "badge " + name; $("phase").textContent = name.toUpperCase();
+  $("task").textContent = s.info.task || "";
+  const ofTotal = ph.total ? ` / ${ph.total}` : "";
+  const saved = s.episodes.length ? ` · ${s.episodes.length} saved` : "";
+  $("episode").textContent = (ph.episode ? `${ph.unit || "episode"} ${ph.episode}${ofTotal}` : "") + `${saved} · session ${s.info.session||""}`;
+  const dur = ph.duration_s || 0, el = ph.elapsed_s || 0;
+  $("progress").style.width = dur ? Math.min(100, el/dur*100)+"%" : "0";
+  const frames = name === "recording" ? ` · ${s.episode.frames} frames` : "";
+  $("time").textContent = dur ? `${fmt(el,0)} / ${fmt(dur,0)} s${frames}` : `${fmt(el,0)} s`;
+  $("scene").innerHTML = ph.plan_item ? `<b>now:</b> ${ph.plan_item}` + (ph.next_item ? ` <span class="dim">· next: ${ph.next_item}</span>` : "") : `<span class="dim">no scene plan</span>`;
+  const L = s.loop || {}, sv = s.servo || {}, d = s.disk || {};
+  let tiles = tile("loop", fmt(L.hz), L.hz_level, " Hz") + tile("work p95", fmt(L.work_p95), L.work_level, " ms")
+    + tile("overruns (ep.)", s.episode.overruns, s.episode.overruns>3?"warn":"ok")
+    + tile("servo read errors", s.episode.read_errors, s.episode.read_errors>10?"bad":s.episode.read_errors>0?"warn":"ok")
+    + tile("supply", fmt(sv.voltage_min), sv.voltage_level, " V") + tile("servo temp", fmt(sv.temp_max,0), sv.temp_level, " °C");
+  if (sv.load){ const worst = Object.entries(sv.load).sort((a,b)=>b[1]-a[1])[0];
+    tiles += tile("max load " + worst[0].replace("_"," "), fmt(worst[1],0), sv.load_level[worst[0]], " %"); }
+  tiles += tile("dataset", fmt(d.dataset_mb,0), "ok", " MB") + tile("disk free", fmt(d.free_gb,0), d.level, " GB");
+  for (const [n,c] of Object.entries(s.cameras)) tiles += tile(n+" fps", fmt(c.fps), c.fps_level);
+  $("tiles").innerHTML = tiles;
+  for (const [n,c] of Object.entries(s.cameras)){
+    const el = $("cam-"+n); if (!el) continue;
+    el.innerHTML = `<span class="${c.age_ms_level}">age ${fmt(c.age_ms,0)} ms</span> · <span class="${c.repeat_ratio_level}">repeat ${fmt((c.repeat_ratio||0)*100,0)} %</span> · skips ${c.skips??"–"} · <span class="${c.latency_ms_level}">driver ${fmt(c.latency_ms)} ms</span> · light ${fmt(c.brightness,0)}`;
+  }
+  $("issues").innerHTML = s.issues.length ? s.issues.map(i => `<li class="${i.level}">${i.msg}</li>`).join("") : `<li class="ok">all checks ok</li>`;
+  $("events").innerHTML = s.events.map(e => `<li class="${e.level==='info'?'dim':e.level}">${e.t} ${e.msg}</li>`).join("");
+  $("eps").innerHTML = "<tr><th>episode</th><th>frames</th><th>overruns</th><th>work p95</th><th>cam used/deliv.</th></tr>" +
+    s.episodes.map(e => `<tr><td>${e.episode_index}</td><td>${e.frames}</td><td class="${e.overruns>3?'warn':''}">${e.overruns}</td><td>${e.work_ms_p95}</td><td>${Object.keys(e.camera_frames_used).map(k=>e.camera_frames_used[k]+"/"+e.camera_frames_delivered[k]).join(" ")}</td></tr>`).join("");
+  if (s.chart){
+    const c = s.chart;
+    s.motors.forEach((m,i) => {
+      const col = k => c[k].map(r => r ? r[i] : null);
+      plot($("jc-"+i), c.t, [col("sent"), col("leader"), col("follower")], ["#d2a8ff","#58a6ff","#3fb950"], {load: c.load.map(r => r ? r[i] : null)});
+      const err = sv.track_err && sv.track_err[m];
+      const last = c.leader.length-1;
+      $("jv-"+i).innerHTML = `L ${fmt(c.leader[last][i])} · F ${fmt(c.follower[last][i])}` + (err!==undefined ? ` · <span class="${err>20?'bad':err>10?'warn':'ok'}">Δ ${fmt(err)}</span>` : "");
+    });
+    plot($("period"), c.period_ms.map((_,i)=>i), [c.period_ms], ["#e6e8eb"], {ref: 1000/(s.info.fps||30), min: 0});
+  }
+}
+let lastOk = Date.now();
+async function poll(){
+  try { const r = await fetch("/state", {cache:"no-store"}); update(await r.json()); lastOk = Date.now(); }
+  catch(e) { console.error(e); }
+  const stale = Date.now()-lastOk > 2000;
+  if (stale) built = false;  // rebuild (and reconnect the streams) once the recorder is back
+  $("stale").style.display = stale ? "block" : "none";
+  setTimeout(poll, 250);
+}
+poll();
+</script></body></html>
