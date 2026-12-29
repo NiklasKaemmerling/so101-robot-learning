@@ -3,3 +3,5 @@ site/*
 /outputs/
 .vscode/
 *.pyc
+.env
+.DS_Store

@@ -14,6 +14,11 @@ dev = [
 lerobot = [
     "lerobot[dataset,feetech,viz]>=0.7.1",
 ]
+# Training and running policies (scripts/training, scripts/evaluation). Exact version: the trained
+# policies and the evaluation scripts, which hook into LeRobot internals, were used with 0.7.1.
+policy = [
+    "lerobot[core_scripts,training,feetech,smolvla,remote]==0.7.1",
+]
 
 [tool.ruff]
 line-length = 100
@@ -21,6 +26,11 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP", "SIM", "N"]
+
+# Formatted, but the logic was deliberately left as tested on the robot.
+[tool.ruff.lint.per-file-ignores]
+"scripts/dataset/prepare_dataset.py" = ["E501"]
+"scripts/evaluation/*.py" = ["E501", "E731", "B023", "B905", "SIM105"]
 
 [tool.pytest.ini_options]
 testpaths = ["python"]
