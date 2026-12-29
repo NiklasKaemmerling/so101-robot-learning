@@ -11,6 +11,9 @@ dev = [
     "ruff>=0.17.8",
     "zensical>=0.1.7",
 ]
+lerobot = [
+    "lerobot[dataset,feetech,viz]>=0.7.1",
+]
 
 [tool.ruff]
 line-length = 100

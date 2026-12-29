@@ -1,1 +1,5 @@
 site/*
+/data/
+/outputs/
+.vscode/
+*.pyc
