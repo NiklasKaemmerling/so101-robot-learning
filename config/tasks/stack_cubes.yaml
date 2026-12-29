@@ -1,0 +1,24 @@
+# Stack three cubes (red at the bottom, yellow in the middle, green on top), then knock the tower over.
+#
+# Continuous recording: no episodes for the operator. The task is cyclic (the knock-over is the
+# reset) and the head camera shows which step comes next, so one long stream is fine: training
+# samples 1-2 s action chunks from anywhere in it. The stream is saved automatically in segments
+# of segment_s seconds (each a dataset episode); a crash loses at most one segment, and only the
+# chunks that would cross a segment boundary are lost for training (~1-2 % at 120 s).
+# Keys: Esc / q stops and saves the running segment; ← / r discards the running segment.
+
+task: "Stack the red cube, then the yellow cube on it, then the green cube on top, then knock the tower over."
+
+segment_s: 120
+
+# Recorded time to aim for (shown by `collect.py status`). ~50-60 s per cycle -> 100 cycles ≈ 90 min.
+target_minutes: 90
+
+notes: |
+  Pass through the rest pose after every knock-over: one fixed point per cycle.
+  Order is fixed: red stays where it is and becomes the base; yellow onto red; green onto yellow.
+  Grasp every cube from the top, centered. Place by lowering straight down, release, lift straight up.
+  Knock the tower over with one sideways push of the open gripper at the height of the green cube.
+  If a cube falls off the stack, recover calmly and keep going: clean recoveries are useful data.
+  Only press ← / r (discards the running segment, up to segment_s seconds) for real mistakes.
+  If cubes leave the workspace or end up touching, fix them by hand and continue.

@@ -1,0 +1,27 @@
+# Task definition for scripts/collect.py. Copy with:  uv run python scripts/collect.py new <name>
+
+# Instruction stored with every frame. Policies that take language (SmolVLA, pi0) are trained on it,
+# so write it as an imperative sentence and keep it identical across sessions.
+task: "Pick up the red cube and place it in the bowl."
+
+# Recording is a continuous loop: → / n ends (saves) an episode and the next starts right away;
+# Esc / q ends the session. episode_time_s is only a safety cap (null = none).
+episode_time_s: 60
+# Unrecorded pause between episodes for resetting the scene (0 = none, teleoperation continues).
+reset_time_s: 0
+# Total episodes you aim for (shown by `collect.py status`).
+target_episodes: 50
+
+# Scene variations, cycled across all episodes of the task. Before each session the plan for its
+# episodes is printed: set the scene accordingly during each reset.
+variations:
+  - "object at A1 (front left)"
+  - "object at A2 (front center)"
+  - "object at A3 (front right)"
+  - "object at B1 (back left)"
+  - "object at B2 (back center)"
+  - "object at B3 (back right)"
+
+# Free text, saved in the session log: strategy, start pose, anything a later reader must know.
+notes: |
+  Start every episode from the rest pose. Grasp from the top.

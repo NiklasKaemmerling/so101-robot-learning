@@ -1,0 +1,15 @@
+uv run lerobot-teleoperate \
+  --robot.type=so101_follower \
+  --robot.port=/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B8E115807-if00 \
+  --robot.id=follower \
+  --robot.max_relative_target=30 \
+  --robot.position_p_coefficient=32 \
+  --robot.position_d_coefficient=16 \
+  --robot.cameras="{ overhead: {type: opencv, index_or_path: /dev/video0, width: 640, height: 480, fps: 30, fourcc: MJPG}, wrist: {type: opencv, index_or_path: /dev/video2, width: 640, height: 480, fps: 30, fourcc: MJPG}}" \
+  --teleop.type=so101_leader \
+  --teleop.port=/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79016595-if00 \
+  --teleop.id=leader \
+  --fps=30 \
+  --display_data=true \
+  --display_ip=192.168.64.1 \
+  --display_port=9876

@@ -1,0 +1,83 @@
+# Hardware configuration: the single source of truth for scripts/collect.py.
+# Values are passed to lerobot-record as --robot.* / --teleop.* arguments.
+
+fps: 30
+
+follower:
+  type: so101_follower
+  port: /dev/serial/by-id/usb-1a86_USB_Single_Serial_5B8E115807-if00
+  id: follower
+  # Tuned with scripts/record_teleop.py (see outputs/teleop_recordings):
+  # P=32 halves the servo lag vs. P=16, a 30° clamp no longer caps the shoulder torque.
+  max_relative_target: 30
+  position_p_coefficient: 32
+  position_d_coefficient: 16
+
+leader:
+  type: so101_leader
+  port: /dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79016595-if00
+  id: leader
+
+# Two views are the common setup for SO-101 datasets: a fixed scene camera plus a wrist camera.
+# Keep the fixed camera mounted rigidly: moving it between sessions hurts the policy.
+#
+# Both Innomaker cameras report the same serial (SN0001), so /dev/v4l/by-id cannot tell them apart
+# and /dev/videoN depends on attach order. by-path names the (virtual) USB port instead. In the VM
+# that port follows the order in which UTM attaches the cameras: check the preview images that
+# `collect.py record` saves (or scripts/stream_cameras.py) whenever the cameras were re-attached.
+# The preflight also compares each camera with config/camera_refs/<name>.jpg and swaps the
+# paths for the session if they are the wrong way round.
+cameras:
+  overhead:
+    type: opencv
+    index_or_path: /dev/v4l/by-path/pci-0000:00:05.0-usb-0:1:1.0-video-index0
+    width: 640
+    height: 480
+    fps: 30
+    fourcc: MJPG
+  wrist:
+    type: opencv
+    index_or_path: /dev/v4l/by-path/pci-0000:00:05.0-usb-0:2:1.0-video-index0
+    width: 640
+    height: 480
+    fps: 30
+    fourcc: MJPG
+
+# Rerun viewer (on the Mac host). Off: the dashboard replaces it. If enabled, the viewer must be
+# running, otherwise rerun buffers every frame in memory and stalls the control loop; the
+# recorder checks this at start and disables the display if the viewer is not reachable.
+display:
+  enabled: false
+  ip: 192.168.64.1
+  port: 9876
+
+# Where datasets are written, relative to the repo root (git-ignored).
+data_root: data
+
+push_to_hub: false
+
+# Live dashboard served by the recorder while recording (scripts/dashboard.py).
+dashboard:
+  enabled: true
+  host: 0.0.0.0  # reachable from the Mac; 127.0.0.1 for local only
+  port: 8001
+  url_hint: http://192.168.64.4:8001  # VM address as seen from the Mac
+
+# Recording (scripts/record_session.py via collect.py record).
+recording:
+  # Encode the videos while recording instead of after each episode. Tested in the VM with both
+  # cameras: 30 fps stable, save_episode ~1-2 s for a 120 s segment (in the background).
+  streaming_encoding: true
+  # Threads per video encoder (2 cameras -> 2 encoders). null = all cores. Lower it if servo
+  # read errors show up while recording: the encoding load disturbs the VM's USB emulation.
+  encoder_threads: null
+  # The dataset is written in a separate process; this many seconds of frames can wait in shared
+  # memory (~55 MB per second with two cameras) while it saves an episode.
+  writer_buffer_s: 10
+  # Episodes shorter than this are discarded (e.g. → / n pressed twice).
+  min_episode_s: 2
+  # A failed servo read (garbled reply, seen in the VM under encoding load) skips one tick;
+  # only this many failures in a row abort the session.
+  max_consecutive_read_failures: 15
+  # Spoken prompts ("Recording episode 1", "Reset the environment"); needs spd-say.
+  play_sounds: false
