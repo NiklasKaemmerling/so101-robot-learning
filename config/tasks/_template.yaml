@@ -1,4 +1,4 @@
-# Task definition for scripts/collect.py. Copy with:  uv run python scripts/collect.py new <name>
+# Task definition for scripts/recording/collect.py. Copy with:  uv run python scripts/recording/collect.py new <name>
 
 # Instruction stored with every frame. Policies that take language (SmolVLA, pi0) are trained on it,
 # so write it as an imperative sentence and keep it identical across sessions.

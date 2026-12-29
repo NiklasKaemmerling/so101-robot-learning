@@ -12,11 +12,13 @@ Layout (data/ is git-ignored):
     data/<task>/merged/<task>_<date>/ all good sessions merged, the dataset you train on
 
 Usage:
-    uv run python scripts/collect.py new pick_cube          # create a task file from the template
-    uv run python scripts/collect.py record pick_cube       # record the next session
-    uv run python scripts/collect.py record pick_cube --resume s003   # add episodes to a session
-    uv run python scripts/collect.py status                 # episodes per task and session
-    uv run python scripts/collect.py merge pick_cube --exclude s002   # build the training dataset
+    uv run python scripts/recording/collect.py new pick_cube  # create a task file from the template
+    uv run python scripts/recording/collect.py record pick_cube       # record the next session
+    # add episodes to a session
+    uv run python scripts/recording/collect.py record pick_cube --resume s003
+    uv run python scripts/recording/collect.py status  # episodes per task and session
+    # build the training dataset
+    uv run python scripts/recording/collect.py merge pick_cube --exclude s002
 
 Keys during recording: right arrow / n = episode done, left arrow / r = re-record the episode,
 Esc / q = stop the session.
@@ -37,7 +39,7 @@ from pathlib import Path
 
 import yaml
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 CONFIG = REPO / "config"
 TASKS = CONFIG / "tasks"
 
@@ -329,7 +331,7 @@ def cmd_record(args: argparse.Namespace) -> None:
         "episodes_recorded": recorded,
         "resume": bool(args.resume),
         "error": error,
-        "recorder": "scripts/record_session.py (raw timestamps)",
+        "recorder": "scripts/recording/record_session.py (raw timestamps)",
         "episode_stats": summary.get("episodes", []),
         "task": task["task"],
         "scene_plan": [variations[(done_before + i) % len(variations)] for i in range(recorded)]
@@ -381,13 +383,18 @@ def training_copy(tdir: Path, session: Path) -> Path:
     if log.exists():
         if json.loads(log.read_text())["source_frames"] == dataset_info(session)["total_frames"]:
             return copy
-        sys.exit(f"{copy} is older than the session: scripts/clean_session.py --overwrite")
+        sys.exit(f"{copy} is older than the session: scripts/dataset/clean_session.py --overwrite")
     cache = tdir / "quality" / f"{session.name.rsplit('_', 1)[1]}.json"
     result = json.loads(cache.read_text())["result"] if cache.exists() else {}
     if "hands_s" not in result:
-        sys.exit(f"{session.name} not checked for hands yet: scripts/check_quality.py {tdir.name}")
+        sys.exit(
+            f"{session.name} not checked for hands yet: "
+            f"scripts/dataset/check_quality.py {tdir.name}"
+        )
     if result["hands_s"] > 0:
-        sys.exit(f"{session.name} shows hands: run scripts/clean_session.py {tdir.name} first")
+        sys.exit(
+            f"{session.name} shows hands: run scripts/dataset/clean_session.py {tdir.name} first"
+        )
     return session
 
 

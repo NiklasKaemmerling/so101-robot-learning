@@ -9,8 +9,9 @@ Swaps everything that belongs to a camera, so the dataset is as if recorded with
 A full copy is kept in data/<task>/backups/<session>.bak_<timestamp> first.
 
 Usage:
-    uv run python scripts/swap_cameras.py data/stack_cubes/sessions/25122026/stack_cubes_s005
-    uv run python scripts/swap_cameras.py <dataset> --cams overhead wrist
+    uv run python scripts/dataset/swap_cameras.py \
+        data/stack_cubes/sessions/25122026/stack_cubes_s005
+    uv run python scripts/dataset/swap_cameras.py <dataset> --cams overhead wrist
 """
 
 from __future__ import annotations

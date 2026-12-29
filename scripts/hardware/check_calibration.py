@@ -16,7 +16,8 @@ connected, the position limits and homing offsets stored in the servos are read 
 torque untouched) and compared with the files.
 
 Usage:
-    uv run python scripts/check_calibration.py [--previous outputs/calibration_backups/<ts>]
+    uv run python scripts/hardware/check_calibration.py \
+        [--previous outputs/calibration_backups/<ts>]
 """
 
 from __future__ import annotations
@@ -27,7 +28,7 @@ from pathlib import Path
 
 import yaml
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 CAL_DIR = Path.home() / ".cache" / "huggingface" / "lerobot" / "calibration"
 MAX_RES = 4095
 HOMING_RAW = 2047

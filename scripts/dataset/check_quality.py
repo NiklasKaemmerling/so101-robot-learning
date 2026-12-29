@@ -23,9 +23,9 @@ The limits below were set on s001-s017 (2026-12-27): they separate the sorted-ou
 s001-s004 from the later ones. They are a rule of thumb, not a prediction of the success rate.
 
 Usage:
-    uv run python scripts/check_quality.py stack_cubes                    # all sessions
-    uv run python scripts/check_quality.py stack_cubes -s s018 s019       # these, with details
-    uv run python scripts/check_quality.py stack_cubes --no-video         # joint data only, fast
+    uv run python scripts/dataset/check_quality.py stack_cubes                    # all sessions
+    uv run python scripts/dataset/check_quality.py stack_cubes -s s018 s019  # these, with details
+    uv run python scripts/dataset/check_quality.py stack_cubes --no-video  # joint data only, fast
 """
 
 from __future__ import annotations
@@ -39,6 +39,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "recording"))
 from collect import load_robot, task_dir
 
 FPS = 30.0

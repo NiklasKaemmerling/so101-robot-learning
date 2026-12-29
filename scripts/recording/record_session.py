@@ -35,6 +35,7 @@ from __future__ import annotations
 import contextlib
 import logging
 import math
+import sys
 import threading
 import time
 from dataclasses import dataclass, field
@@ -49,6 +50,8 @@ from lerobot.teleoperators.so_leader import SOLeader, SOLeaderTeleopConfig
 from lerobot.utils.errors import DeviceNotConnectedError
 from lerobot.utils.keyboard_input import init_keyboard_listener
 from lerobot.utils.utils import log_say
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "hardware"))
 from record_teleop import read_follower_block
 
 LOOP_TIMES = [

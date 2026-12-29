@@ -8,9 +8,9 @@ A V4L2 camera can be opened by one process only: stop this script before lerobot
 lerobot-teleoperate use the cameras.
 
 Usage:
-    uv run python scripts/stream_cameras.py
-    uv run python scripts/stream_cameras.py --camera /dev/video0 --camera /dev/video2
-    uv run python scripts/stream_cameras.py --port 8080 --quality 70
+    uv run python scripts/hardware/stream_cameras.py
+    uv run python scripts/hardware/stream_cameras.py --camera /dev/video0 --camera /dev/video2
+    uv run python scripts/hardware/stream_cameras.py --port 8080 --quality 70
 
 Endpoints: /  (all cameras), /stream/<name> (MJPEG), /snapshot/<name>.jpg, /stats (JSON)
 """
@@ -28,7 +28,7 @@ import cv2
 import numpy as np
 import yaml
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 cv2.utils.logging.setLogLevel(cv2.utils.logging.LOG_LEVEL_ERROR)  # no spam while retrying
 RETRY_S = 3.0
 BOUNDARY = "frame"

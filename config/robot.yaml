@@ -1,4 +1,4 @@
-# Hardware configuration: the single source of truth for scripts/collect.py.
+# Hardware configuration: the single source of truth for scripts/recording/collect.py.
 # Values are passed to lerobot-record as --robot.* / --teleop.* arguments.
 
 fps: 30
@@ -7,7 +7,7 @@ follower:
   type: so101_follower
   port: /dev/serial/by-id/usb-1a86_USB_Single_Serial_5B8E115807-if00
   id: follower
-  # Tuned with scripts/record_teleop.py (see outputs/teleop_recordings):
+  # Tuned with scripts/hardware/record_teleop.py (see outputs/teleop_recordings):
   # P=32 halves the servo lag vs. P=16, a 30° clamp no longer caps the shoulder torque.
   max_relative_target: 30
   position_p_coefficient: 32
@@ -24,7 +24,7 @@ leader:
 # Both Innomaker cameras report the same serial (SN0001), so /dev/v4l/by-id cannot tell them apart
 # and /dev/videoN depends on attach order. by-path names the (virtual) USB port instead. In the VM
 # that port follows the order in which UTM attaches the cameras: check the preview images that
-# `collect.py record` saves (or scripts/stream_cameras.py) whenever the cameras were re-attached.
+# `collect.py record` saves (or scripts/hardware/stream_cameras.py) whenever the cameras were re-attached.
 # The preflight also compares each camera with config/camera_refs/<name>.jpg and swaps the
 # paths for the session if they are the wrong way round.
 cameras:
@@ -56,14 +56,14 @@ data_root: data
 
 push_to_hub: false
 
-# Live dashboard served by the recorder while recording (scripts/dashboard.py).
+# Live dashboard served by the recorder while recording (scripts/recording/dashboard.py).
 dashboard:
   enabled: true
   host: 0.0.0.0  # reachable from the Mac; 127.0.0.1 for local only
   port: 8001
   url_hint: http://192.168.64.4:8001  # VM address as seen from the Mac
 
-# Recording (scripts/record_session.py via collect.py record).
+# Recording (scripts/recording/record_session.py via collect.py record).
 recording:
   # Encode the videos while recording instead of after each episode. Tested in the VM with both
   # cameras: 30 fps stable, save_episode ~1-2 s for a 120 s segment (in the background).

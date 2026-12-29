@@ -19,11 +19,11 @@ The extra follower values come from the same bus packet as the position (one blo
 registers 56..66), so they cost no extra bus time. The servos' protection settings are read once
 and written to ``<csv>.json``.
 
-Analyse the result with ``scripts/analyze_teleop.py``.
+Analyse the result with ``scripts/hardware/analyze_teleop.py``.
 
 Usage:
-    uv run python scripts/record_teleop.py --duration 30
-    uv run python scripts/record_teleop.py --max-relative-target none --reuse-obs
+    uv run python scripts/hardware/record_teleop.py --duration 30
+    uv run python scripts/hardware/record_teleop.py --max-relative-target none --reuse-obs
 """
 
 from __future__ import annotations
@@ -41,7 +41,7 @@ from lerobot.teleoperators.so_leader import SOLeader, SOLeaderTeleopConfig
 
 FOLLOWER_PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B8E115807-if00"
 LEADER_PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B79016595-if00"
-OUT_DIR = Path(__file__).resolve().parent.parent / "outputs" / "teleop_recordings"
+OUT_DIR = Path(__file__).resolve().parents[2] / "outputs" / "teleop_recordings"
 
 # STS3215 registers 56..66, contiguous, read as one block per tick
 BLOCK = [
@@ -279,7 +279,9 @@ def main() -> None:
             robot.disconnect()
 
     logging.info("Wrote %d ticks to %s", tick, out)
-    logging.info("Analyse: uv run --with matplotlib python scripts/analyze_teleop.py %s", out)
+    logging.info(
+        "Analyse: uv run --with matplotlib python scripts/hardware/analyze_teleop.py %s", out
+    )
 
 
 if __name__ == "__main__":

@@ -25,10 +25,12 @@ Single frames that arrived damaged from a camera are left out as well. The episo
 there, one missing frame is only 33 ms.
 
 Usage:
-    uv run python scripts/clean_session.py stack_cubes -s s025 --dry-run   # show the cuts only
-    uv run python scripts/clean_session.py stack_cubes                     # all that need it
-    uv run python scripts/clean_session.py stack_cubes -s s025 --still 0.5 # cut standstill as well
-    uv run python scripts/clean_session.py stack_cubes -s s039 --misgrips --cut 0:10.5-23
+    # show the cuts only
+    uv run python scripts/dataset/clean_session.py stack_cubes -s s025 --dry-run
+    uv run python scripts/dataset/clean_session.py stack_cubes  # all that need it
+    # cut standstill as well
+    uv run python scripts/dataset/clean_session.py stack_cubes -s s025 --still 0.5
+    uv run python scripts/dataset/clean_session.py stack_cubes -s s039 --misgrips --cut 0:10.5-23
 """
 
 from __future__ import annotations
@@ -45,6 +47,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "recording"))
 from check_quality import (
     CAMERAS,
     FPS,
@@ -424,7 +428,10 @@ def main() -> None:
             cache = tdir / "quality" / f"{name}.json"
             result = json.loads(cache.read_text())["result"] if cache.exists() else {}
             if "hands_s" not in result:
-                sys.exit(f"{name} not checked yet, run first: scripts/check_quality.py {args.task}")
+                sys.exit(
+                    f"{name} not checked yet, run first: "
+                    f"scripts/dataset/check_quality.py {args.task}"
+                )
             if result["hands_s"] > 0:
                 wanted.append(name)
         print(f"Sessions with hands: {', '.join(wanted) or 'none'}")

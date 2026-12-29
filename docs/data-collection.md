@@ -29,7 +29,7 @@ Parquet and MP4 are open formats, so converting to any of these is a short scrip
 
 `lerobot-record` stores `timestamp = frame_index / fps`, an ideal grid; when servo positions and
 camera frames really arrived is lost. `collect.py record` therefore uses its own recorder
-(`scripts/record_session.py`): same teleoperation loop, same LeRobotDataset, plus the raw timing.
+(`scripts/recording/record_session.py`): same teleoperation loop, same LeRobotDataset, plus the raw timing.
 
 | Where | What |
 |---|---|
@@ -63,14 +63,14 @@ Sessions are grouped by recording day; the numbers continue across days, so ever
 ## Workflow
 
 ```bash
-uv run python scripts/collect.py new pick_cube        # task file from the template
-uv run python scripts/collect.py record pick_cube     # next session, prints the scene plan
-uv run python scripts/collect.py status               # progress per task and session
+uv run python scripts/recording/collect.py new pick_cube        # task file from the template
+uv run python scripts/recording/collect.py record pick_cube     # next session, prints the scene plan
+uv run python scripts/recording/collect.py status               # progress per task and session
 uv run lerobot-dataset-viz --repo-id local/pick_cube_s001 \
     --root data/pick_cube/sessions/27122026/pick_cube_s001 --episode-index 0   # inspect
-uv run python scripts/check_quality.py stack_cubes -s s018   # rate a session as training data
-uv run python scripts/clean_session.py stack_cubes            # cut hands out (cleaned copies)
-uv run python scripts/collect.py merge pick_cube --exclude s002   # training dataset
+uv run python scripts/dataset/check_quality.py stack_cubes -s s018   # rate a session as training data
+uv run python scripts/dataset/clean_session.py stack_cubes            # cut hands out (cleaned copies)
+uv run python scripts/recording/collect.py merge pick_cube --exclude s002   # training dataset
 ```
 
 Two recording modes, chosen in the task file:
@@ -79,7 +79,7 @@ Two recording modes, chosen in the task file:
   show unambiguously. No episode boundaries for the operator; the stream is saved automatically
   every `segment_s` seconds as one dataset episode (training samples action chunks of 1-2 s from
   anywhere, so boundaries only cost the chunks that would cross them). Saving runs in a separate
-  process (`scripts/dataset_process.py`) and does not pause teleoperation; at the boundary the
+  process (`scripts/recording/dataset_process.py`) and does not pause teleoperation; at the boundary the
   next segment starts with the next tick. Keys: **Esc / q** stop and save the running segment, **← / r** discard it.
 - **Episodes** (`episode_time_s`): **→ / n** episode done, the next starts right away,
   **← / r** redo it, **Esc / q** stop (the running episode is dropped). `reset_time_s` adds an
@@ -100,7 +100,7 @@ a tick can take the same camera frame twice and skip the next one; the dashboard
 
 ## Quality check
 
-`scripts/check_quality.py stack_cubes` rates every session after recording (not during it: the CPU
+`scripts/dataset/check_quality.py stack_cubes` rates every session after recording (not during it: the CPU
 load disturbs the servo bus) and only reads the datasets. Standstill of 0.5 s and more is cut
 first, so later trimming does not change the result.
 
@@ -119,7 +119,7 @@ dropped or misplaced cube is listed with its time.
 ## Cutting hands out
 
 Shuffling the cubes by hand between two towers breaks the link between colour and position, but
-the hand is in the images. `scripts/clean_session.py stack_cubes` cuts every stretch with a hand on
+the hand is in the images. `scripts/dataset/clean_session.py stack_cubes` cuts every stretch with a hand on
 the table (plus 0.5 s on both sides) out of all sessions that show one and writes a copy to
 `data/<task>/cleaned/`; the original stays untouched. The episode is split at each cut, because
 the cubes jump there. `--still 0.5` cuts standstill in the same step, `--dry-run` only lists the

@@ -8,8 +8,8 @@ one 33 ms tick. Two lags are reported:
 - ``lag goal->follower``:   servo response only, from the goal actually written
 
 Usage:
-    uv run python scripts/analyze_teleop.py outputs/teleop_recordings/teleop_XXXX.csv
-    uv run --with matplotlib python scripts/analyze_teleop.py <csv> --plot
+    uv run python scripts/hardware/analyze_teleop.py outputs/teleop_recordings/teleop_XXXX.csv
+    uv run --with matplotlib python scripts/hardware/analyze_teleop.py <csv> --plot
 """
 
 from __future__ import annotations
@@ -187,7 +187,7 @@ def plot(path, d, motors, t_lead, t_obs, t_goal) -> None:
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
     except ImportError:
-        print("matplotlib missing: uv run --with matplotlib python scripts/analyze_teleop.py ...")
+        print("matplotlib missing: uv run --with matplotlib python <this script> ...")
         return
 
     has_load = f"load.{motors[0]}" in d

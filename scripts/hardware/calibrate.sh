@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Calibrate the SO-101 arms with lerobot-calibrate, then evaluate the result right away.
 #
-#   scripts/calibrate.sh            # follower, then leader
-#   scripts/calibrate.sh follower   # only the follower
-#   scripts/calibrate.sh leader     # only the leader
-#   scripts/calibrate.sh check      # only evaluate the current files
+#   scripts/hardware/calibrate.sh            # follower, then leader
+#   scripts/hardware/calibrate.sh follower   # only the follower
+#   scripts/hardware/calibrate.sh leader     # only the leader
+#   scripts/hardware/calibrate.sh check      # only evaluate the current files
 #
 # Ports and ids come from config/robot.yaml. The previous calibration files are backed up to
 # outputs/calibration_backups/<timestamp>/ first; the new ones are copied to config/calibration/.
@@ -18,7 +18,7 @@
 #      makes the follower stop short (seen on the elbow).
 set -euo pipefail
 
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 which="${1:-both}"
 case "$which" in both | follower | leader | check) ;; *)
     echo "usage: $0 [both|follower|leader|check]" >&2
@@ -38,7 +38,7 @@ leader_file="$cal_root/teleoperators/so_leader/$leader_id.json"
 
 if [[ "$which" == check ]]; then
     echo "=== Evaluation ==="
-    exec uv run python scripts/check_calibration.py
+    exec uv run python scripts/hardware/check_calibration.py
 fi
 
 backup="outputs/calibration_backups/$(date +%Y%m%d_%H%M%S)"
@@ -75,5 +75,5 @@ cp "$leader_file" config/calibration/leader.json
 echo -e "\nCalibration files copied to config/calibration/"
 
 echo -e "\n=== Evaluation ==="
-uv run python scripts/check_calibration.py --previous "$backup" | tee "$backup/report.txt"
+uv run python scripts/hardware/check_calibration.py --previous "$backup" | tee "$backup/report.txt"
 echo -e "\nReport saved to $backup/report.txt"
