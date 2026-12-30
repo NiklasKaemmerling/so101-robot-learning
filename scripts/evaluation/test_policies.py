@@ -30,6 +30,7 @@ import cv2
 import numpy as np
 import pandas as pd
 from label_eval import SUBTASKS, H, W, cube_masks, densest, look
+from start_pose import REST
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
@@ -299,9 +300,9 @@ def run(stage, policy, layout, seconds):
     print(
         f"\n{short(policy)}: {s['towers']} towers, {placed(s)} cubes placed. Closed gripper: {grip if grip else '-'} (26 Dec 2026: 14 to 15)."
     )
-    earlier = [r["pose"] for r in results()]
-    if earlier and (far := np.abs(np.array(pose) - np.median(earlier, 0)))[:5].max() > 10:
-        print(f"Note: the arm started {far[:5].max():.0f} degrees away from the usual start pose.")
+    far = np.abs(np.array(pose) - list(REST.values()))[:5].max()  # without the gripper
+    if far > 10:
+        print(f"Note: the arm started {far:.0f} degrees away from the rest pose of the recordings.")
     if s["hands"]:
         print(
             f"A hand was in the picture {s['hands']} times, so this run is not comparable. Better repeat it."
@@ -351,7 +352,7 @@ def reference(seconds=120):
 def ready():
     if (
         ask(
-            "Arm in the usual resting pose, hand near the power switch? [Enter] start, [q] quit",
+            "Arm folded, hand near the power switch? It moves to the rest pose first. [Enter] start, [q] quit",
             ("", "q"),
         )
         == "q"

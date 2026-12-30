@@ -2,6 +2,7 @@
 
 The robot loop only hands over a copy of the newest camera images, at most 10 times per second, and never waits.
 Tracking, labeling and the web server run in their own process (scripts/evaluation/live_view.py). The page can only watch.
+Before the policy starts, the arm moves to the rest pose of the recordings (scripts/evaluation/start_pose.py).
 Settings: LIVE_PORT (default 8765), LIVE_HOST (default 127.0.0.1, so only this computer can open it).
 """
 
@@ -41,6 +42,10 @@ def main():
 
         shadow = Shadow(policy, float(os.environ["MAX_STEP"]))
         shadow.install()
+    else:
+        import start_pose
+
+        start_pose.install()
     original = SentryStrategy._log_telemetry
     ticks, last = 0, 0.0
 

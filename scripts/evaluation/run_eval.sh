@@ -78,7 +78,7 @@ POLICY="$policy" python scripts/evaluation/rollout_live.py --strategy.type=sentr
   --dataset.push_to_hub=false --dataset.rgb_encoder.vcodec=auto --play_sounds=false \
   ${opts[@]+"${opts[@]}"} "$@" || echo "The rollout ended with an error. Labeling what was recorded."
 trap - INT
-[ -d "$out" ] || { echo "Nothing was recorded"; exit 1; }
+[ -n "$(find "$out/data" -name "*.parquet" 2>/dev/null)" ] || { echo "Nothing was recorded"; exit 1; }
 mkdir -p "$out/eval"
 printf '{"policy": "%s", "seconds": %s, "replan": %s, "p_gain": %s, "d_gain": %s, "max_step": %s}\n' \
   "$policy" "$seconds" "${REPLAN:-null}" "$P_GAIN" "$D_GAIN" "$MAX_STEP" > "$out/eval/settings.json"

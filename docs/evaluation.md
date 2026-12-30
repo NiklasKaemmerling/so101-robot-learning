@@ -36,10 +36,11 @@ Run it directly on macOS, not in a Linux VM: only macOS can use the Mac's GPU.
     switch off at the end. http://localhost:8765 shows live where the policy wants each joint. At the end you get a
     report on jumps, positions outside the recordings and goals far from the arm (also in `eval/shadow.json`).
     A clean report is no proof that the policy is safe, because it did not drive the arm itself.
-4. Put the cubes on the table, keep a hand near the power switch, and start with 60 seconds:
+4. Put the cubes on the table, fold the arm, keep a hand near the power switch, and start with 60 seconds:
 
         scripts/evaluation/run_eval.sh outputs/train/act_stack_cubes_noidle/checkpoints/100000/pretrained_model 60
 
+    The arm first moves to its [start pose](#start-pose), then the policy takes over.
     Ctrl+C stops early and still saves and labels the recording.
     Watch it live at http://localhost:8765: both cameras, the current subtask, results so far and loop speed. The page
     can only watch, not control. By default only this computer can open it. To watch from elsewhere, use one of these:
@@ -63,6 +64,31 @@ The overhead camera must stand as it did for the recordings. A cube counts as pl
 color, at the marked spot, at the right height, fully visible, no gripper beside it, for 0.3 s. If the camera moved,
 measure the X in a 320x240 image and pass its place: `python scripts/evaluation/label_eval.py <recording> --mark <x> <y - 8>`.
 Compare several recordings in one table: `python scripts/evaluation/label_eval.py data/rollout_*`.
+
+Until 30 December the labeling missed most towers in daylight, because the yellowish table looked like the yellow cube.
+Label older recordings made in daylight again with the same command. It overwrites their `eval/` folder.
+
+## Start pose
+
+Before each run the arm moves within 3 seconds to the rest pose of the recordings
+([why](dataset.md#start-pose-of-the-arm)). All joints move at once in a straight line, so the arm must be folded already:
+
+- If the arm is not folded, it does not move, and the program ends with "The arm is not folded" and the joints that are
+  too far away. Fold it like at the start of a recording and start again.
+- If something blocks the arm, the program ends with "The arm did not reach the rest pose". The policy does not start.
+- Ctrl+C also stops this movement.
+- After the run the arm goes back to the pose in which it was found, as before.
+- In shadow mode the arm does not move there, because the leader drives it.
+
+This was tested with a stand-in for the robot, not yet on the arm. For the first run on the arm:
+
+1. Take the cubes off the table and fold the arm. Keep a hand on the power switch.
+2. Start a run of 10 seconds: `scripts/evaluation/run_eval.sh <checkpoint>/pretrained_model 10`.
+3. After "Moving to the rest pose of the recordings (3 s)" the arm should move slowly and only a little, mostly in the
+   wrist, without touching the table. If it does anything else, switch off the power. After the 3 seconds the policy moves
+   the arm.
+
+Do not compare results from before and after 30 December directly: the runs started in another pose.
 
 ## Compare policies
 
