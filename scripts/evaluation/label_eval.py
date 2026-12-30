@@ -33,6 +33,10 @@ W, H, FPS, STEP = (
 HZ = FPS / STEP
 SUBTASKS = ["place red", "place yellow", "place green", "knock over"]
 CLOSED, OPEN = 17.0, 22.0  # gripper position: about 14.5 when it holds a cube
+# Daylight tints the white table and the shadows yellow, over a larger area than a cube has. The cube itself is far more
+# yellow then: its blue is about 0.35 of its red, on the table 0.6 or more. In lamp light the cube can be pale as well,
+# but never more than 420 pixels are, so nothing changes there.
+PALE, TINTED = 0.56, 450
 
 
 def cube_masks(f):
@@ -42,7 +46,10 @@ def cube_masks(f):
     green = (g > r + 12) & (g > b - 2) & (g < 130) & (g > 30)
     yy, xx = np.mgrid[:H, :W]
     table = (yy > 50) & (yy < 212) & (xx > 25) & (xx < 298)
-    return [m & table for m in (red, yellow, green)]
+    red, yellow, green = (m & table for m in (red, yellow, green))
+    pale = yellow & (b > PALE * r)
+    yellow &= ~(pale & (pale.sum((1, 2), keepdims=True) > TINTED))
+    return [red, yellow, green]
 
 
 def densest(m, w=18):
