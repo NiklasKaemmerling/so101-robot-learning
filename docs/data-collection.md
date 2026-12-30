@@ -123,10 +123,10 @@ Shuffling the cubes by hand between two towers breaks the link between colour an
 the hand is in the images. `scripts/dataset/clean_session.py stack_cubes` cuts every stretch with a hand on
 the table (plus 0.5 s on both sides) out of all sessions that show one and writes a copy to
 `data/<task>/cleaned/`; the original stays untouched. The episode is split at each cut, because
-the cubes jump there. `--still 0.5` cuts standstill in the same step, `--dry-run` only lists the
-cuts. Each copy is checked afterwards: joint data identical, no hands on the table. Single frames that
+the cubes jump there. `--still 1.5` cuts long standstill in the same step ([why
+1.5 s](dataset.md#build-the-training-dataset)), `--dry-run` only lists the cuts. Each copy is checked afterwards: joint data identical, no hands on the table. Single frames that
 arrived damaged from a camera are left out as well, but only in sessions that need a copy for another
-reason. In the others cut them with `--cut E:FROM-TO`.
+reason or are cleaned with `--still`.
 
 The detection does not see fingers over the robot base (top centre of the overhead image). Look at
 these places yourself after shuffling and cut them with `--cut`, as in s051.

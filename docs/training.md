@@ -26,8 +26,8 @@ python scripts/dataset/prepare_dataset.py data/<output>_strict <session folder> 
 
 Unlike `collect.py merge`, it does not check whether hands are visible or whether a session has a
 cleaned copy. Cutting the first second was useful up to s016, because saving a segment paused the arm.
-In newer sessions and in the cleaned copies the fixed cuts mainly remove good data, and on the copy of
-s032 the script stops with an error.
+In newer sessions and in the cleaned copies the fixed cuts mainly remove good data, and the script
+stops with an error on episodes that contain only standstill.
 
 The existing policies were trained on these datasets:
 

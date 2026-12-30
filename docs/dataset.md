@@ -5,7 +5,7 @@ icon: lucide/blocks
 # Dataset
 
 What the recordings for the task `stack_cubes` contain, how good they are as training data, and how to build
-the training dataset from them. State: 29 December 2026.
+the training dataset from them. State: 30 December 2026.
 
 **The task.** An SO-101 robot arm puts a red cube on a mark on the table (the X), a yellow cube on the red one
 and a green cube on top. Then it pushes the tower over to the right and starts again. A person steers this arm
@@ -17,10 +17,14 @@ alone. Two kinds are planned here, ACT and SmolVLA ([Training](training.md)).
 without a break and holds many attempts. A *frame* is one row of data with one image per camera, 30 per
 second. A *round* goes from an empty X to the tower and its fall.
 
+**Which version the numbers describe.** The statistics on this page were measured before standstill of 1.5 s
+and more was cut out on 30 December. The final dataset is 2.5 minutes shorter: 183.9 minutes, 286 episodes and
+331,074 frames ([Build the training dataset](#build-the-training-dataset)).
+
 ## Summary
 
 - **Train with all 41 sessions from s005 to s051**: 186.5 minutes, 288 episodes, 1,276 carried cubes. No
-  session has to be left out. Four sessions need a cut of 0.1 s, because a camera image is damaged there.
+  session has to be left out. Damaged images in four sessions are cut out in the final dataset.
 - **Build the dataset with `collect.py merge`**, not with `prepare_dataset.py`. The second one would remove
   12.9 minutes of good data, among them the start of 37 of the 39 corrections that were shown on purpose. [The
   commands](#build-the-training-dataset).
@@ -269,12 +273,17 @@ was found in the versions used.
 
 ### Build the training dataset
 
+Built on 30 December as `data/stack_cubes_all`:
+
 ```bash
-# 1. cut out the four damaged images (writes copies, the originals stay)
-uv run python scripts/dataset/clean_session.py stack_cubes -s s006 --cut 0:71.3-71.4
-uv run python scripts/dataset/clean_session.py stack_cubes -s s008 --cut 1:69.5-69.6
-uv run python scripts/dataset/clean_session.py stack_cubes -s s018 --cut 0:30.3-30.4
-uv run python scripts/dataset/clean_session.py stack_cubes -s s031 --cut 0:57.5-57.6
+# 1. cut out long standstill and damaged images (writes copies, the originals stay)
+clean="uv run python scripts/dataset/clean_session.py stack_cubes --still 1.5 --overwrite"
+$clean -s s006 s008 s010 s011 s015 s016 s017 s018 s019 s020 s021 s023 s026 \
+  s028 s029 s030 s031 s032 s033 s034 s035 s036 s043 s045 s047 s048
+$clean -s s038 --cut 0:10.5-12.9 0:22-24.4 0:58.8-61.2 0:79-80.9 1:69.6-71.6 2:40-45.4
+$clean -s s039 --misgrips --cut 0:10.4-22.9
+$clean -s s040 --cut 0:90-94.1 1:6.4-11.7
+$clean -s s051 --cut 1:72-75.8 1:105-114.2
 
 # 2. merge all sessions, cleaned copies first
 uv run python scripts/recording/collect.py merge stack_cubes --exclude s001 s002 s003 s004
@@ -283,8 +292,18 @@ uv run python scripts/recording/collect.py merge stack_cubes --exclude s001 s002
 mv "$(ls -d data/stack_cubes/merged/stack_cubes_* | tail -1)" data/stack_cubes_all
 ```
 
-The result has 292 episodes, because each of the four cuts splits one, and 335,616 frames. Then copy
-`data/stack_cubes_all` to the computer with the GPU and start the training there:
+The result has 286 episodes, 331,074 frames and 183.9 minutes. 2.5 minutes of standstill are gone, and two
+short episodes of s032 that showed nothing else.
+
+**Why 1.5 s.** From this length on, almost only the folded arm stands still, mostly at the start or end of an
+episode. Shorter pauses are part of the task: holding a cube, letting it go, the closed gripper beside the
+cube before a correction. 0.1 s stays on each side of a cut.
+
+**Not for s041.** The script measures standstill in the original. In s041 it would remove the closed gripper
+beside the cube in 8 of the 15 corrections. s027, s042 and s049 are left out because they would lose at most
+0.5 s.
+
+Copy `data/stack_cubes_all` to the computer with the GPU and start the training there:
 
 ```bash
 scripts/training/train_smolvla.sh stack_cubes_all --save_freq=5000
@@ -293,10 +312,10 @@ scripts/training/train_act.sh stack_cubes_all
 
 Good to know:
 
-- **The commands were tested** in a separate copy of the project. They take about 7 minutes and the result
-  needs 5.6 GB. All columns of all sessions and 916 compared images are identical to the sources. On the
-  result, both training scripts ran 3 (ACT) and 2 (SmolVLA) steps on a CPU. A full training on a GPU was not
-  tested.
+- **The commands were run** in a separate copy of the project, and the result was taken over. They take about 25
+  minutes and the result needs 5.9 GB. Joint data and commands of all sessions and 160 compared images are
+  identical to the sources. ACT ran 3 steps on it on a CPU. SmolVLA ran 2 steps on an earlier version without
+  the standstill cut. A full training on a GPU was not tested.
 - **Do not run them while recording.** Cutting encodes videos and needs most of the processor.
 - **Remove an older `data/stack_cubes_all` first.** Otherwise step 3 moves the new dataset into the old
   folder.
@@ -354,7 +373,7 @@ fills such blocks up and ignores the filled part in the loss, so nothing has to 
 None is needed for the commands above.
 
 - `collect.py merge --name <name>`: write directly to `data/<name>`, so that step 3 is not needed.
-- `clean_session.py`: also write a copy if only damaged images were found, so that step 1 works without times.
+- `clean_session.py`: also write a copy if only damaged images were found. Now this needs `--still`.
 - `prepare_dataset.py`: skip episodes without motion, or remove the script.
 
 ## Demonstration quality
@@ -733,12 +752,12 @@ uv run --with matplotlib python scripts/dataset/analyze_dataset.py
 ```
 
 The first run takes about 12 minutes, later ones about 2. It does not change the text and the tables of this
-page: update them by hand after new recordings. After the four cuts a new run shows 292 episodes and 335,616
-frames.
+page: update them by hand after new recordings. After the standstill cut a new run shows other numbers than
+this page.
 
 **How it was checked.**
 
-- After the four cuts, the analysis rates all 41 sessions `use` (run in the separate copy of the project).
+- With only the four damaged images cut out, the analysis rates all 41 sessions `use` (run in a separate copy).
 - Phases: 40 random moments were judged by eye without knowing the result. 32 matched exactly, 37 (92 %) with
   the neighbouring phase.
 - Images: contact sheets of all 41 sessions, all 29 repairs and 48 fits of the cube outline were looked at.
