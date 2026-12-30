@@ -77,10 +77,11 @@ Two recording modes, chosen in the task file:
 
 - **Continuous** (`segment_s` set, e.g. `stack_cubes`): for cyclic tasks whose state the cameras
   show unambiguously. No episode boundaries for the operator; the stream is saved automatically
-  every `segment_s` seconds as one dataset episode (training samples action chunks of 1-2 s from
-  anywhere, so boundaries only cost the chunks that would cross them). Saving runs in a separate
-  process (`scripts/recording/dataset_process.py`) and does not pause teleoperation; at the boundary the
-  next segment starts with the next tick. Keys: **Esc / q** stop and save the running segment, **← / r** discard it.
+  every `segment_s` seconds as one dataset episode (training samples action chunks of 1.7 s for SmolVLA
+  or 3.3 s for ACT from anywhere, so boundaries only cost the chunks that would cross them). Saving
+  runs in a separate process (`scripts/recording/dataset_process.py`) and does not pause teleoperation
+  (up to s016 it did, for 1.0 to 1.7 s); at the boundary the next segment starts with the next tick.
+  Keys: **Esc / q** stop and save the running segment, **← / r** discard it.
 - **Episodes** (`episode_time_s`): **→ / n** episode done, the next starts right away,
   **← / r** redo it, **Esc / q** stop (the running episode is dropped). `reset_time_s` adds an
   unrecorded pause between episodes; episodes under `recording.min_episode_s` are discarded.
@@ -124,7 +125,11 @@ the table (plus 0.5 s on both sides) out of all sessions that show one and write
 `data/<task>/cleaned/`; the original stays untouched. The episode is split at each cut, because
 the cubes jump there. `--still 0.5` cuts standstill in the same step, `--dry-run` only lists the
 cuts. Each copy is checked afterwards: joint data identical, no hands on the table. Single frames that
-arrived damaged from a camera are left out as well.
+arrived damaged from a camera are left out as well, but only in sessions that need a copy for another
+reason. In the others cut them with `--cut E:FROM-TO`.
+
+The detection does not see fingers over the robot base (top centre of the overhead image). Look at
+these places yourself after shuffling and cut them with `--cut`, as in s051.
 
 `collect.py merge` takes the cleaned copy where there is one and stops if a session shows hands
 or was not checked by `check_quality.py`. While recording, keep the arm still for a second before

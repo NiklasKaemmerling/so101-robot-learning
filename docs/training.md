@@ -10,9 +10,13 @@ NVIDIA GPU.
 
 ## Build a training dataset
 
-`scripts/dataset/prepare_dataset.py` merges sessions into one dataset. It cuts the last 10 s of each
-session and the first second of each later segment, and drops frames where the robot stands
-completely still. `--idle-threshold 1.0` also drops very slow motion:
+Build new datasets with `collect.py merge`. It takes the cleaned copies, stops if a session shows hands,
+and neither cuts nor encodes anything again. The commands for `stack_cubes` and the reasons are in
+[Dataset](dataset.md#build-the-training-dataset).
+
+The datasets of the existing policies were built with `scripts/dataset/prepare_dataset.py`. It cuts the
+last 10 s of each session and the first second of each later segment, and drops frames where the robot
+stands completely still. `--idle-threshold 1.0` also drops very slow motion:
 
 ```bash
 export OMP_NUM_THREADS=1  # about 8x faster on the 32-core machines
@@ -21,7 +25,9 @@ python scripts/dataset/prepare_dataset.py data/<output>_strict <session folder> 
 ```
 
 Unlike `collect.py merge`, it does not check whether hands are visible or whether a session has a
-cleaned copy: pass the folders in `data/<task>/cleaned/` yourself where they exist.
+cleaned copy. Cutting the first second was useful up to s016, because saving a segment paused the arm.
+In newer sessions and in the cleaned copies the fixed cuts mainly remove good data, and on the copy of
+s032 the script stops with an error.
 
 The existing policies were trained on these datasets:
 
@@ -37,8 +43,8 @@ The first recording, s001, had the labels `overhead` and `wrist` swapped; a corr
 Sessions s002 to s013 are already correct, so do not swap them.
 
 The task is a loop: stack red, yellow, green, knock the tower over, start again. Recordings are
-continuous 120 s segments, and each segment is one LeRobot episode. Do not split them into single
-attempts.
+continuous 120 s segments, and each segment is one LeRobot episode. In the cleaned copies the episodes
+are shorter, because every cut splits a segment. Do not split them into single attempts.
 
 ## Train
 
